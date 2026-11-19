@@ -1,0 +1,145 @@
+{
+ "name": "Taça 5 · Gaiolas — os bichos do Lorde Malvric (sons avulsos)",
+ "description": "painel de sons: clique na faixa para tocar uma vez, na hora em que o bicho reage",
+ "mode": -1,
+ "sounds": [
+  {
+   "name": "01 · Gaiola 1 · Pseudodragão — chiado curioso, alguém chega perto",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola1_pseudodragao_chiado.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "02 · Gaiola 1 · Pseudodragão — irritado, cutucaram a gaiola",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola1_pseudodragao_irritado.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "03 · Gaiola 2 · Pixie — sininhos, ela tenta chamar atenção",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola2_pixie_sininhos.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "04 · Gaiola 2 · Pixie — bate as asas rasgadas, solta brilho",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola2_pixie_asas_e_brilho.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "05 · Gaiola 2 · Pixie — chamado fraco, pede ajuda",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola2_pixie_chamado_fraco.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "06 · Gaiola 3 · Cão intermitente — latido de filhote",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola3_cao_latido_de_filhote.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "07 · Gaiola 3 · Cão intermitente — ganido, está com medo",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola3_cao_ganido.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "08 · Gaiola 3 · Cão intermitente — late e pisca (tenta se teletransportar)",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola3_cao_pisca_e_some.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "09 · Gaiola 4 · Fera deslocadora — rosnado baixo, aviso",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola4_fera_rosnado_baixo.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "10 · Gaiola 4 · Fera deslocadora — bufo, mão perto da grade",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola4_fera_bufo.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "11 · Gaiola 4 · Fera deslocadora — miado grave, com fome",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola4_fera_miado_grave.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "12 · Gaiola 4 · Fera deslocadora — ronronar, calma",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola4_fera_ronronar.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "13 · Gaiola 4 · Fera deslocadora — o som vem de dois lugares",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola4_fera_duas_vozes_deslocadas.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "14 · Gaiola 5 · Corvo — grasnido",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola5_corvo_grasnido.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "15 · Gaiola 5 · Corvo — dois grasnidos curtos",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola5_corvo_grasnido_curto.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "16 · Gaiola 5 · Corvo — voz grave, antes de repetir uma frase",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola5_corvo_grave_falando.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "17 · Gaiola 6 · Sapo de cristal — coaxar comum",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola6_sapo_coaxar.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "18 · Gaiola 6 · Sapo de cristal — coaxar que tine como vidro",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola6_sapo_coaxar_de_cristal.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "19 · Gaiola 6 · Sapo de cristal — CANTA: alguém mentiu a até 9 m",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola6_sapo_CANTA_alguem_mentiu.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "20 · Gaiola 7 · Raposa prateada — ganido",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola7_raposa_ganido.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "21 · Gaiola 7 · Raposa prateada — uivo fino, à noite",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola7_raposa_uivo_fino.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "22 · Gaiola 7 · Raposa prateada — choro quase humano (pista da Ysolde)",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiola7_raposa_choro_quase_humano.ogg",
+   "volume": 0.7,
+   "repeat": false
+  },
+  {
+   "name": "23 · Todas as gaiolas — a coleção inteira inquieta (estranho na sala, perigo)",
+   "path": "modules/arcano-taca-de-ambar/assets/gaiolas/gaiolas_TODAS_inquietas.ogg",
+   "volume": 0.7,
+   "repeat": false
+  }
+ ]
+}

@@ -1,0 +1,1041 @@
+{
+ "pastas": [
+  "Fora e telhado",
+  "Térreo — a vitrine",
+  "1º andar — os hóspedes",
+  "2º andar — o Clube do Âmbar"
+ ],
+ "indice": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Hospedaria de luxo da Liga dos Milagres em Westruun. Um diário por cômodo, por andar. Cada um tem a descrição para os jogadores, o guia do mestre e, nos principais, ganchos e rumores.</p><h2>Fora e telhado</h2><ul class=\"aw-lista\"><li>{{local:praca}}</li><li>{{local:jardim}}</li><li>{{local:telhado}}</li></ul><h2>Térreo — a vitrine</h2><ul class=\"aw-lista\"><li>{{local:galeria}}</li><li>{{local:saguao}}</li><li>{{local:salao}}</li><li>{{local:jogos}}</li><li>{{local:termas}}</li><li>{{local:galeria_leste}}</li><li>{{local:escritorio}}</li><li>{{local:cofre}}</li><li>{{local:cozinha}}</li><li>{{local:copa}}</li><li>{{local:adega}}</li><li>{{local:servico}}</li></ul><h2>1º andar — os hóspedes</h2><ul class=\"aw-lista\"><li>{{local:hall}}</li><li>{{local:imperial}}</li><li>{{local:topazio}}</li><li>{{local:granada}}</li><li>{{local:quartos}}</li><li>{{local:copa1}}</li><li>{{local:antessala}}</li><li>{{local:poco1}}</li></ul><h2>2º andar — o Clube do Âmbar</h2><ul class=\"aw-lista\"><li>{{local:vestibulo}}</li><li>{{local:patamar}}</li><li>{{local:clube}}</li><li>{{local:ambar}}</li><li>{{local:escribas}}</li><li>{{local:arquivo}}</li><li>{{local:penhores}}</li><li>{{local:circulo}}</li><li>{{local:olho}}</li><li>{{local:gabinete}}</li><li>{{local:dourado}}</li><li>{{local:guarda}}</li><li>{{local:copa2}}</li></ul></div>",
+ "locais": [
+  {
+   "id": "praca",
+   "nome": "Praça e rua da Taça",
+   "pasta": "Fora e telhado",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Praça pública</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Fora e telhado</span></div><p class=\"aw-resumo\">A praça onde as carruagens param e a cidade olha para dentro sem poder entrar.</p><p>Pedra clara, gasta e manchada de chuva, com casas de telha vermelha e cinza em volta. As carruagens encostam, um criado abre a portinhola, e do outro lado do gradil dourado começa outro mundo.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "O Garrafa e o guarda",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/praca_evento.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">A praça onde as carruagens param e a cidade olha para dentro sem poder entrar.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Praça pública</td></tr><tr><th>Quem cuida</th><td>A cidade (os Escudos patrulham)</td></tr><tr><th>Horário</th><td>Sempre aberta</td></tr><tr><th>Quem frequenta</th><td>Cocheiros, vendedores, curiosos, guardas de Westruun</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Pedra clara, gasta e manchada de chuva, com casas de telha vermelha e cinza em volta. As carruagens encostam, um criado abre a portinhola, e do outro lado do gradil dourado começa outro mundo.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Postes de ferro, bancos de pedra, bancas de flores, o gradil dourado e o pórtico com o disco da taça.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Rodas na pedra, cavalos, pregão das bancas; à noite, só passos de guarda.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Cavalo, pão das bancas e, quando o vento vira, perfume caro.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Guarda de Westruun}}</li><li>{{ator:Cabo Brunna Tesk}}</li><li>{{ator:Escudo — Orren Pike}}</li><li>{{ator:Garrafa, o tabaxi bêbado}}</li><li>{{ator:Escudo — Dalla Rennick}}</li><li>{{ator:Fivela — Dedos, o batedor de carteiras}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>As carruagens e carroças são tokens: mova-as à vontade.</li><li>A porta leste do prédio, sem maçaneta, dá no caracol do gerente; do lado de fora parece um pano de parede.</li><li>De noite, a cúpula acesa ilumina a praça de âmbar: sombras longas, boa cobertura junto das casas.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>A Cabo Brunna Tesk tem ordem de não entrar na Taça sem convite. Ela anota quem entra de madrugada pelo beco leste.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O vidro solto</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Um tabaxi bêbado, o Garrafa, grita na praça que o domo tem um vidro solto e que ele sabe qual é. O Escudo Orren Pike tenta levá-lo preso por desordem, a pedido da casa. O Garrafa foi o vidraceiro que assentou o domo em 829, e está dizendo a verdade. Quem o tirar das mãos do guarda (conversa, suborno em pão quente, ou uma distração) e lhe der um caldo ganha o caminho pelo telhado: entrar na Sala de Âmbar sem quebrar o domo. Se ninguém fizer nada, ele some antes do amanhecer.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Quem entra depois da meia-noite</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Brunna paga por um nome: quem é o homem que chega pelo beco leste quando o térreo fecha.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 2040,
+    "y": 5920
+   }
+  },
+  {
+   "id": "jardim",
+   "nome": "Pórtico e Jardim da Fonte",
+   "pasta": "Fora e telhado",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Jardim de entrada</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Fora e telhado</span></div><p class=\"aw-resumo\">A vitrine da vitrine: gradil dourado, roseiras fora de época e a taça de âmbar que escorre água dourada.</p><p>Passado o pórtico, o barulho da praça fica para trás. Um caminho de seixos corta a grama até uma fonte redonda, onde uma taça de âmbar do tamanho de uma criança derrama um fio de água cor de mel. Há rosas vermelhas abertas, e é inverno.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Pórtico e Jardim da Fonte",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/jardim_v2.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">A vitrine da vitrine: gradil dourado, roseiras fora de época e a taça de âmbar que escorre água dourada.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Jardim de entrada</td></tr><tr><th>Quem cuida</th><td>Odo Brannoch, o porteiro</td></tr><tr><th>Horário</th><td>Do amanhecer à meia-noite</td></tr><tr><th>Quem frequenta</th><td>Hóspedes chegando, criados, o porteiro</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Passado o pórtico, o barulho da praça fica para trás. Um caminho de seixos corta a grama até uma fonte redonda, onde uma taça de âmbar do tamanho de uma criança derrama um fio de água cor de mel. Há rosas vermelhas abertas, e é inverno.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Fonte de mármore com a taça de âmbar, canteiros de rosas, quatro jacarandás, as alas do prédio dos dois lados e a galeria de colunas ao fundo.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Água caindo, pássaros, o quarteto ao longe.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Rosa, terra molhada e pedra fria.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Odo Brannoch}}</li><li>{{ator:Guarda da Taça — Harl Vossen}}</li><li>{{ator:Guarda da Taça — Mirel Tash}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Quem entra na fonte passa a nadar (a bacia tem meio metro de água).</li><li>Nas noites em que a Honra Kinnabari janta na casa, a Centelha (o adranach dela, ainda filhote) espera deitada junto da fonte: o token está oculto no lugar.</li><li>As janelas das alas dão para o jardim: do 1º e do 2º andar, cair aqui são 10 ou 20 pés.</li><li>As rosas florescem o ano todo. Detectar Magia mostra transmutação fraca nos canteiros.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>A taça que brilha na fonte é uma cópia. O cálice verdadeiro dos Brannoch está no nicho do patamar da escadaria.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>A Lista</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Sem nome no livro, ninguém passa do Odo. Ele não aceita ouro; aceita respeito e uma boa razão.</p></div><h2>Rumores (role 1d3)</h2><table class=\"aw-rumores\"><tbody><tr><td class=\"aw-d\">1</td><td>O porteiro é neto do antigo dono.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-v\">Verdade</span></td></tr><tr><td class=\"aw-d\">2</td><td>O porteiro é um golem de libré.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-f\">Falso</span></td></tr><tr><td class=\"aw-d\">3</td><td>As rosas nunca morrem porque a casa paga um mago só para isso.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-v\">Verdade</span></td></tr></tbody></table></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 3600,
+    "y": 4780
+   }
+  },
+  {
+   "id": "telhado",
+   "nome": "Telhado e Domo de Âmbar",
+   "pasta": "Fora e telhado",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Cobertura</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Fora e telhado</span></div><p class=\"aw-resumo\">Telhas ocre, onze chaminés e a “lanterna dos ricos”: o domo de vidro âmbar sobre a Sala de Âmbar.</p><p>Daqui de cima a cidade inteira aparece. As telhas ocre descem em quatro águas e, no meio da ala norte, o domo brilha como brasa: através do vidro se vê, lá embaixo, uma mesa redonda com um mapa.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Telhado e Domo de Âmbar",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/telhado.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Telhas ocre, onze chaminés e a “lanterna dos ricos”: o domo de vidro âmbar sobre a Sala de Âmbar.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Cobertura</td></tr><tr><th>Quem cuida</th><td>Ninguém (a casa não vigia o telhado)</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>Ladrões, gatos e a tabaxi</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p3\">Alto</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Daqui de cima a cidade inteira aparece. As telhas ocre descem em quatro águas e, no meio da ala norte, o domo brilha como brasa: através do vidro se vê, lá embaixo, uma mesa redonda com um mapa.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Telhado em U, cumeeiras, chaminés fumegando, o domo com nervuras douradas e o jardim 30 pés abaixo.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Vento, pombos, o tique-taque abafado que sobe do Clube.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Fumaça de macieira e resina quente.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Véu-de-Fumaça, a tabaxi ardilosa}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Sair da borda do telhado é queda de 30 pés até o térreo (3d6).</li><li>O vidro solto do Garrafa: a folha junto da nervura norte do domo não tem chumbo. Quem sabe qual é (o tabaxi bêbado da praça sabe) tira o vidro com Destreza CD 12 e desce por corda até a Mesa das Dívidas sem quebrar nada.</li><li>A porta secreta junto do domo (só o mestre vê): abrir QUEBRA o domo; fechar conserta. Há também a macro “quebrar ou consertar o domo”.</li><li>Com o domo quebrado, quem entra no rombo cai 10 pés em cima da Mesa das Dívidas (1d6).</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O domo é a única entrada do Clube que não passa por guarda nem alarme, até alguém cair na mesa: quem entra na Sala de Âmbar sem o Aelis recebe, uma rodada depois, a visita do Penhor, o adranach do gerente.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Pela lanterna</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Entrar pelo domo evita três andares de vigilância e termina no pior cômodo possível para cair.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Telhado",
+    "x": 1872,
+    "y": 2340
+   }
+  },
+  {
+   "id": "galeria",
+   "nome": "Galeria de Colunas",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Varanda de entrada</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Seis colunas de mármore, dois guardas arcanos de bronze e a porta dupla do saguão.</p><p>Uma varanda de mármore separa o jardim do saguão. Dos dois lados da porta, em pedestais, duas figuras encapuzadas de bronze dourado, de manto estrelado e rosto de metal liso, seguram cajados com uma chama azul que não queima nem apaga. Elas se encaram, e quem passa, passa entre os dois olhares.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Seis colunas de mármore, dois guardas arcanos de bronze e a porta dupla do saguão.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Varanda de entrada</td></tr><tr><th>Quem cuida</th><td>A casa</td></tr><tr><th>Horário</th><td>Sempre</td></tr><tr><th>Quem frequenta</th><td>Todo mundo que entra e sai</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Uma varanda de mármore separa o jardim do saguão. Dos dois lados da porta, em pedestais, duas figuras encapuzadas de bronze dourado, de manto estrelado e rosto de metal liso, seguram cajados com uma chama azul que não queima nem apaga. Elas se encaram, e quem passa, passa entre os dois olhares.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Colunas, piso de mármore em losangos, as duas estátuas arcanas, vitrais âmbar e vermelhos.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Passos no mármore; a porta dupla abrindo sem ranger.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Cera, pedra e um fio de ozônio perto das chamas azuis.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>As estátuas são peças do mapa (e existem como token em tokens/).</li><li>As portas laterais dão para as galerias das alas.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>As duas estátuas são imagens do Milagreiro, o mestre da Liga: manto de luz de estrelas e máscara de mitral. São só estátuas. O guardião de verdade da casa é o adranach do gerente, que ninguém vê de dia.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 3600,
+    "y": 3060
+   }
+  },
+  {
+   "id": "saguao",
+   "nome": "Grande Saguão",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Saguão e recepção</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Onde a casa recebe, registra, desarma e faz o hóspede beber o brinde.</p><p>Mármore de duas cores, um medalhão com a taça no piso e, ao fundo, a escadaria imperial subindo em três lances de passadeira vinho. À direita a recepção, à esquerda o guarda-armas. Ao pé da escada, duas estátuas douradas seguram tochas, e ninguém jamais as viu acender.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Grande Saguão",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/saguao_v2.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Onde a casa recebe, registra, desarma e faz o hóspede beber o brinde.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Saguão e recepção</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré (o gerente recebe em pessoa quem importa)</td></tr><tr><th>Horário</th><td>Do amanhecer à meia-noite</td></tr><tr><th>Quem frequenta</th><td>Hóspedes, criados, guardas</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Mármore de duas cores, um medalhão com a taça no piso e, ao fundo, a escadaria imperial subindo em três lances de passadeira vinho. À direita a recepção, à esquerda o guarda-armas. Ao pé da escada, duas estátuas douradas seguram tochas, e ninguém jamais as viu acender.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Escadaria imperial, vitral de três metros no patamar, nicho com um cálice antigo, recepção, guarda-armas, dois porta-tochas dourados.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Sino de balcão, pena no livro, o quarteto vindo do salão.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Vinho de Emon, cera de abelha, perfume caro.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Criada da Taça}}</li><li>{{ator:Guarda da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Regras da casa: a Lista; armas, cajados e focos no guarda-armas, com recibo; ninguém levanta a voz; magia só com licença; o Clube não é para hóspedes.</li><li>O brinde da casa: todo hóspede novo bebe uma taça de âmbar diante do gerente, que então escreve o nome no livro.</li><li>O BRINDE, EM JOGO: é um ritual de vidência disfarçado de boas-vindas. Quem bebe da taça de âmbar diante do gerente liga a própria voz às taças da casa: daí em diante, tudo o que essa pessoa disser a até 3 metros de qualquer taça de âmbar (uma em cada quarto, uma em cada mesa) é ouvido no Olho de Âmbar, com alguns minutos de atraso. Dura enquanto ela estiver hospedada e volta a valer cada vez que ela entrar na casa. Não é veneno nem encanto: não há teste de resistência, e quem bebe não sente nada. Detectar Magia mostra adivinhação fraca na taça e no vinho; Arcanismo CD 15 reconhece um elo de vidência. Recusar é permitido e é anotado: quem não bebe não ganha quarto. Fingir que bebeu pede Prestidigitação (CD 14) contra a Percepção do gerente. Para se livrar: Remover Maldição, Dissipar Magia (CD 15), ou tirar o cálice dos Brannoch do nicho da escadaria, que cega todas as taças de uma vez. Taça virada, coberta ou fora do cômodo não ouve.</li><li>A escadaria imperial só leva ao 1º andar. De dia há dois criados no saguão; de noite, quatro.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Quem bebe o brinde “afina” as taças de âmbar da casa à própria voz: daí em diante o Olho de Âmbar ouve o que ele diz perto de qualquer taça. Os dois porta-tochas são só estátuas. O que anda no saguão de madrugada é o Penhor, o adranach do Aelis, solto para rondar a casa depois que o térreo fecha. O cálice do nicho é o verdadeiro cálice dos Brannoch, foco de todas as taças: sem ele, o Olho fica cego.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O cálice do avô</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Odo quer de volta o cálice do nicho. Não sabe o que ele faz; sabe que era da família.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O recibo</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Recuperar as armas do guarda-armas sem o recibo, ou com o recibo de outro.</p></div><h2>Rumores (role 1d3)</h2><table class=\"aw-rumores\"><tbody><tr><td class=\"aw-d\">1</td><td>Alguma coisa anda no saguão de madrugada.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-v\">Verdade</span></td></tr><tr><td class=\"aw-d\">2</td><td>O gerente é dono da casa.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-f\">Falso</span></td></tr><tr><td class=\"aw-d\">3</td><td>Quem recusa o brinde não fica.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-v\">Verdade</span></td></tr></tbody></table></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 3600,
+    "y": 2304
+   }
+  },
+  {
+   "id": "salao",
+   "nome": "Grande Salão",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Salão de baile e restaurante</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Baile, banquete e restaurante: palco ao norte, pista de marchetaria no meio, a mesa de honra num canto.</p><p>O salão é o coração barulhento da casa, e mesmo ele fala baixo. Mesas redondas de toalha até o chão, prata, flores, uma vela dentro de uma taça de âmbar em cada centro de mesa. Num palco de três degraus, um piano de cauda, uma harpa e um violoncelo. No meio, a pista: um sol de madeira com a taça no centro.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Grande Salão",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/salao.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Baile, banquete e restaurante: palco ao norte, pista de marchetaria no meio, a mesa de honra num canto.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Salão de baile e restaurante</td></tr><tr><th>Quem cuida</th><td>O maître da casa; à noite, o Quarteto Âmbar</td></tr><tr><th>Horário</th><td>Almoço e jantar; baile nas noites de festa; fecha à meia-noite</td></tr><tr><th>Quem frequenta</th><td>Hóspedes, sócios do Clube, convidados</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">O salão é o coração barulhento da casa, e mesmo ele fala baixo. Mesas redondas de toalha até o chão, prata, flores, uma vela dentro de uma taça de âmbar em cada centro de mesa. Num palco de três degraus, um piano de cauda, uma harpa e um violoncelo. No meio, a pista: um sol de madeira com a taça no centro.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Palco com piano, harpa e violoncelo; pista de dança de marchetaria; quatro mesas redondas e a mesa de honra; lareira grande a oeste.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>O Quarteto Âmbar, talheres, risada contida.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Assado, vinho, cera quente.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Pell Arrowe (Quarteto Âmbar)}}</li><li>{{ator:Músico do Quarteto Âmbar}}</li><li>{{ator:Criada da Taça}}</li><li>{{ator:Guarda da Taça — Sela Brand}}</li><li>{{ator:Zahir al-Mourad (hóspede)}}</li><li>{{ator:Dona Brunhild Pedrafunda (hóspede)}}</li><li>{{ator:Pim Tortadoce (hóspede)}}</li><li>{{ator:Lucan Verso-Triste (hóspede)}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Jantar de três pratos com vinho: 1 po. Sala reservada: 2 po.</li><li>As mesas barram o passo; o palco fica 2 pés acima do piso.</li><li>Três portas ao sul dão na cozinha; o arco a leste dá no saguão.</li><li>À meia-noite as taças das mesas são recolhidas.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Cada taça de centro de mesa escuta. O Quarteto sabe disso (são do Sorriso Dourado) e toca mais alto quando alguém de quem gosta começa a falar demais.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>A música mais alta</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Pell erra uma nota de propósito sempre que o grupo fala de negócios perto de uma taça. Ele está avisando.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 2040,
+    "y": 2520
+   }
+  },
+  {
+   "id": "jogos",
+   "nome": "Sala de Jogos",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Cassino da casa</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Feltro verde, bar, lareira e a Roda da Fortuna: aqui a casa empresta com um sorriso.</p><p>Luz baixa, parquet escuro, um tapete verde e ouro com a taça no centro. Duas mesas de cartas, uma de dados, uma roleta que a casa chama de Roda da Fortuna, e um bar comprido de madeira encerada com a parede de garrafas atrás. Num canto, atrás de uma grade dourada, o caixa.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Sala de Jogos",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/jogos.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Feltro verde, bar, lareira e a Roda da Fortuna: aqui a casa empresta com um sorriso.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Cassino da casa</td></tr><tr><th>Quem cuida</th><td>Madame Corvelle</td></tr><tr><th>Horário</th><td>Do pôr do sol à meia-noite</td></tr><tr><th>Quem frequenta</th><td>Hóspedes, jogadores de fora com convite, gente da Miríade de folga</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Luz baixa, parquet escuro, um tapete verde e ouro com a taça no centro. Duas mesas de cartas, uma de dados, uma roleta que a casa chama de Roda da Fortuna, e um bar comprido de madeira encerada com a parede de garrafas atrás. Num canto, atrás de uma grade dourada, o caixa.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Mesas de feltro, fichas, a roleta, o balcão do bar, a lareira, a grade dourada do caixa.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Fichas, dados, gelo no copo, alguém prendendo a respiração.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Charuto, conhaque, couro.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Madame Corvelle}}</li><li>{{ator:Conselheiro Hal Derrow}}</li><li>{{ator:Caelum Virelle (hóspede)}}</li><li>{{ator:Vesper (hóspede)}}</li><li>{{ator:Ignara (hóspede)}}</li><li>{{ator:Fizzwick Engrenâmbar (hóspede)}}</li><li>{{ator:Véu-de-Fumaça, a tabaxi ardilosa}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Mesa: 10 po de entrada. O bar serve por conta da casa a quem está perdendo.</li><li>O caixa aceita penhor: o que entra aqui sobe para a Câmara dos Penhores.</li><li>As mesas e o bar barram o passo.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>A casa não rouba no jogo: empresta. Quem perde assina com a Corvelle, e a dívida vira uma linha no Livro-Razão. O Conselheiro Derrow já deve o bastante para votar como mandam.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>A ficha marcada</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Alguém está ganhando demais com fichas falsas, e a Corvelle prefere resolver sem os guardas.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O anel do elfo</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Caelum quer o anel de família de volta dos penhores, por aposta, compra ou furto.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 5160,
+    "y": 2160
+   }
+  },
+  {
+   "id": "termas",
+   "nome": "Termas",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Casa de banhos</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Piscina de mosaico com a taça e os golfinhos, banho quente redondo, divãs e toalhas dobradas.</p><p>O ar muda na porta: quente, úmido, cheirando a sais. Uma piscina comprida de mosaico azul reflete a luz das janelas, com a taça e dois golfinhos no fundo, ondulando. Num canto, um banho redondo borbulha sozinho.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Termas",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/termas.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Piscina de mosaico com a taça e os golfinhos, banho quente redondo, divãs e toalhas dobradas.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Casa de banhos</td></tr><tr><th>Quem cuida</th><td>Os criados das termas</td></tr><tr><th>Horário</th><td>Da manhã à meia-noite</td></tr><tr><th>Quem frequenta</th><td>Hóspedes; ninguém entra armado</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">O ar muda na porta: quente, úmido, cheirando a sais. Uma piscina comprida de mosaico azul reflete a luz das janelas, com a taça e dois golfinhos no fundo, ondulando. Num canto, um banho redondo borbulha sozinho.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Piscina de mosaico, banho quente, colunas, divãs, vasos, um banco com toalhas.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Água, eco, vozes que parecem mais perto do que estão.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Sais de banho, vapor, pedra molhada.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Criada da Taça}}</li><li>{{ator:Guarda da Taça — Dorn Kessick}}</li><li>{{ator:Gorruk Thane (hóspede)}}</li><li>{{ator:Conselheiro Burl Hasten (nas termas)}}</li><li>{{ator:Mestra Ilvara Sennet (nas termas)}}</li><li>{{ator:Rhogar Vyth (nas termas)}}</li><li>{{ator:Pippa Rolha-de-Ouro (nas termas)}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Banho: 5 pp.</li><li>Quem entra na piscina ou no banho quente passa a nadar.</li><li>É o único lugar da casa sem nenhuma taça de âmbar: o vapor as racha.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Como não há taças aqui, é o único cômodo do térreo onde o Olho não escuta. Os sócios antigos sabem e marcam conversas “de banho”.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Conversa de banho</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Alguém propõe ao grupo uma conversa nas termas, de toalha e sem armas. É o jeito de falar sem ser ouvido.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O marido que subiu e não desceu</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>A Pippa Rolha-de-Ouro não sai das termas há quatro dias. O marido, o Bram, subiu ao Clube para renegociar um prazo e não voltou; a recepção diz que ele partiu, mas o casaco continua no quarto. Ele está no Quarto Dourado, e o anel dele já está num bloco de âmbar da Sala de Âmbar. Ela dá tudo o que tem a quem subir.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O que brilha azul sob o domo</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>A Mestra Ilvara, arquivista aposentada da Reserva Cobalto, vê há três noites o domo piscar em azul depois da meia-noite. Paga em livros raros a quem disser o que é. O Rhogar, o draconato, já olhou pelo vidro numa aposta: viu um espelho que não refletia a sala e uma figura de máscara olhando de volta.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>A linha do conselheiro</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>O Conselheiro Burl Hasten oferece o próprio convite do Clube a quem sumir com a linha dele do Livro-Razão. Ele descreve a sala: “debaixo da lanterna, uma mesa redonda com a cidade em cima; a minha casa tem uma pecinha de latão”.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 4920,
+    "y": 3420
+   }
+  },
+  {
+   "id": "galeria_leste",
+   "nome": "Galeria Leste",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Corredor</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">O corredor de passadeira vermelha entre o jardim e a ala leste.</p><p>Um corredor comprido de mármore com uma passadeira vermelha e dourada de ponta a ponta. Janelas para o jardim de um lado; do outro, as portas das termas e do escritório do gerente.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">O corredor de passadeira vermelha entre o jardim e a ala leste.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Corredor</td></tr><tr><th>Quem cuida</th><td>A casa</td></tr><tr><th>Horário</th><td>Sempre</td></tr><tr><th>Quem frequenta</th><td>Criados, hóspedes a caminho das termas</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Um corredor comprido de mármore com uma passadeira vermelha e dourada de ponta a ponta. Janelas para o jardim de um lado; do outro, as portas das termas e do escritório do gerente.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Passadeira, cômodas de talha, um querubim e um anjo de pedra em pedestais, janelas para o jardim.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Passos abafados pelo tapete.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Cera e flores.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Guarda da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>A ponta sul tinha uma porta para a praça; hoje é janela.</li></ul></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 4380,
+    "y": 4080
+   }
+  },
+  {
+   "id": "escritorio",
+   "nome": "Escritório do Gerente (fachada)",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Escritório</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Onde o Aelis recebe quem não pode subir: escrivaninha, tapete azul e estantes demais.</p><p>Um escritório pequeno e impecável. Escrivaninha com tampo de couro, livro aberto, pena, lacre e um castiçal. Estantes do chão ao teto em duas paredes, e uma poltrona para a visita, mais baixa que a do dono.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Onde o Aelis recebe quem não pode subir: escrivaninha, tapete azul e estantes demais.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Escritório</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>Quando ele quer</td></tr><tr><th>Quem frequenta</th><td>Hóspedes com queixa, fornecedores, devedores pequenos</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Um escritório pequeno e impecável. Escrivaninha com tampo de couro, livro aberto, pena, lacre e um castiçal. Estantes do chão ao teto em duas paredes, e uma poltrona para a visita, mais baixa que a do dono.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Escrivaninha, três cadeiras, estantes, tapete azul.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>O relógio que não se vê; a pena.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Tinta, couro, lacre quente.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Aelis Venmaré}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>O livro sobre a mesa é a Lista de hóspedes, não o Livro-Razão.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>A estante leste é uma porta (trancada, secreta): dá no cofre dos hóspedes e no caracol que sobe até o gabinete verdadeiro, no 2º andar. É o caminho do Gholesh, e o Odo sabe dele.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>A estante que gira</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Achar a porta atrás da estante é achar o caminho mais curto até o Livro-Razão.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 5040,
+    "y": 5080
+   }
+  },
+  {
+   "id": "cofre",
+   "nome": "Cofre dos Hóspedes e Caracol",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Cofre e escada secreta</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Baús de hóspedes atrás da estante e, ao lado, a escada caracol de pedra do gerente.</p><p>Atrás da estante, um cômodo de pedra sem janela: três baús abertos, pilhas de moedas e, num poço redondo ao lado, uma escada caracol de degraus claros subindo no escuro.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Baús de hóspedes atrás da estante e, ao lado, a escada caracol de pedra do gerente.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Cofre e escada secreta</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>Só o gerente e quem ele manda</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Atrás da estante, um cômodo de pedra sem janela: três baús abertos, pilhas de moedas e, num poço redondo ao lado, uma escada caracol de degraus claros subindo no escuro.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Baús, moedas, a escada caracol, uma porta estreita de pedra na parede leste.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Nada. Depois, lá em cima, um relógio.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Pedra, metal, poeira.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Encostar na escada caracol leva direto ao patamar do 2º andar, sem pergunta.</li><li>A porta leste não tem maçaneta por fora: abre para o beco.</li><li>No 1º andar o poço passa fechado, sem porta.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O que está nos baús é o que os hóspedes confiaram à casa. A casa sabe o valor de cada um e cobra por ele quando convém.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 5700,
+    "y": 4560
+   }
+  },
+  {
+   "id": "cozinha",
+   "nome": "Cozinha",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Cozinha</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Fogão de pedra, forno, bancada comprida e três portas para o salão.</p><p>Piso xadrez de terracota, um fogão de pedra aceso, forno de pão, panelas de cobre penduradas e uma bancada onde cabe um boi. Aqui se fala alto: é o único lugar do térreo onde a terceira regra da casa não vale.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Fogão de pedra, forno, bancada comprida e três portas para o salão.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Cozinha</td></tr><tr><th>Quem cuida</th><td>O cozinheiro-chefe</td></tr><tr><th>Horário</th><td>Da madrugada à meia-noite</td></tr><tr><th>Quem frequenta</th><td>Cozinheiros, criados</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Piso xadrez de terracota, um fogão de pedra aceso, forno de pão, panelas de cobre penduradas e uma bancada onde cabe um boi. Aqui se fala alto: é o único lugar do térreo onde a terceira regra da casa não vale.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Fogão, forno, bancada com comida, sacos, cestos, panelas penduradas.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Faca na tábua, panela fervendo, ordens gritadas.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Assado, pão, alho, fumaça.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Criada da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>A escada de serviço fica no cômodo ao lado e sobe os três andares.</li><li>Os criados sabem tudo e contam pouco: custa confiança, não ouro.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Não há taça de âmbar na cozinha: o chefe quebrou a dele “sem querer” no primeiro dia e ninguém repôs.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 1872,
+    "y": 3810
+   }
+  },
+  {
+   "id": "copa",
+   "nome": "Copa",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Copa de serviço</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">A passagem entre a cozinha, a adega e o salão: aparador, armário de louça e pressa.</p><p>Um cômodo estreito de piso xadrez onde os pratos param um segundo antes de ir para o salão.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">A passagem entre a cozinha, a adega e o salão: aparador, armário de louça e pressa.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Copa de serviço</td></tr><tr><th>Quem cuida</th><td>O maître</td></tr><tr><th>Horário</th><td>Nas refeições</td></tr><tr><th>Quem frequenta</th><td>Criados</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Um cômodo estreito de piso xadrez onde os pratos param um segundo antes de ir para o salão.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Aparador comprido, armário de louça, pão e queijo à mão.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Louça, passos apressados.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Pão e vinho aberto.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Duas portas: uma para o salão, outra para a adega.</li></ul></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 2820,
+    "y": 3990
+   }
+  },
+  {
+   "id": "adega",
+   "nome": "Adega",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Adega</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">Tijolo no chão, barris, grades de ferro com garrafas deitadas.</p><p>Mais fresco que o resto da casa. Quatro barris em fila, estantes de ferro com garrafas deitadas, caixotes e um cheiro de madeira molhada de vinho.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Tijolo no chão, barris, grades de ferro com garrafas deitadas.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Adega</td></tr><tr><th>Quem cuida</th><td>O adegueiro</td></tr><tr><th>Horário</th><td>Sob chave fora das refeições</td></tr><tr><th>Quem frequenta</th><td>Adegueiro, criados</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Mais fresco que o resto da casa. Quatro barris em fila, estantes de ferro com garrafas deitadas, caixotes e um cheiro de madeira molhada de vinho.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Barris, estantes de ferro, caixotes, cestos.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Uma gota num balde.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Vinho, rolha, tijolo úmido.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>O vinho de Emon do brinde da casa fica no barril marcado com a taça.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O vinho do brinde é vinho comum. O que afina o hóspede às taças é a taça, não a bebida.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 2580,
+    "y": 4780
+   }
+  },
+  {
+   "id": "servico",
+   "nome": "Entrada de Serviço e Escada",
+   "pasta": "Térreo — a vitrine",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Entrada de serviço</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · Térreo</span></div><p class=\"aw-resumo\">A porta dos fundos da casa e a escada que os hóspedes nunca veem.</p><p>Piso de laje, caixotes, sacos e uma escada de madeira em dois lances. Por aqui entram a lenha, o peixe e todo mundo que não pode ser visto no saguão.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">A porta dos fundos da casa e a escada que os hóspedes nunca veem.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Entrada de serviço</td></tr><tr><th>Quem cuida</th><td>O mordomo da casa</td></tr><tr><th>Horário</th><td>Da madrugada à meia-noite</td></tr><tr><th>Quem frequenta</th><td>Fornecedores, criados</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Piso de laje, caixotes, sacos e uma escada de madeira em dois lances. Por aqui entram a lenha, o peixe e todo mundo que não pode ser visto no saguão.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Porta para a rua oeste, escada de serviço, caixotes, um armário.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Carroça descarregando.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Lenha, serragem, peixe.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>A escada de serviço sobe os três andares. No último lance há uma porta de ferro com alarme arcano e um guarda.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>É o caminho mais discreto para cima até o 1º andar; daí para o 2º, o alarme da porta de ferro avisa a sala da guarda.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>De avental</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Entrar como fornecedor ou criado: a casa contrata extras em noite de baile e não confere rostos.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "Térreo",
+    "x": 1368,
+    "y": 5040
+   }
+  },
+  {
+   "id": "hall",
+   "nome": "Hall Superior e Balcão",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Hall dos hóspedes</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">O topo da escadaria: tapete azul, sofá, duas poltronas e o balcão sobre o jardim.</p><p>A escadaria termina num hall silencioso. O tapete é grosso a ponto de engolir os passos. Um sofá, duas poltronas e uma mesinha de chá esperam ninguém em particular; além de uma porta envidraçada, um balcão dá para o jardim e a fonte.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Hall Superior e Balcão",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/hall_v3.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">O topo da escadaria: tapete azul, sofá, duas poltronas e o balcão sobre o jardim.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Hall dos hóspedes</td></tr><tr><th>Quem cuida</th><td>Os criados do andar</td></tr><tr><th>Horário</th><td>Sempre</td></tr><tr><th>Quem frequenta</th><td>Hóspedes</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">A escadaria termina num hall silencioso. O tapete é grosso a ponto de engolir os passos. Um sofá, duas poltronas e uma mesinha de chá esperam ninguém em particular; além de uma porta envidraçada, um balcão dá para o jardim e a fonte.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Poço da escadaria com balaustrada dourada, tapete azul, sofá e poltronas, balcão, corredores de passadeira vermelha para as duas alas.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Quase nada: um criado que aparece antes de ser chamado.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Linho passado, lenha de macieira.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Guarda da Taça — Tobin Rask}}</li><li>{{ator:Criada da Taça}}</li><li>{{ator:Syllene Folha-de-Prata (hóspede)}}</li><li>{{ator:Lady Marisol Avenwood (hóspede)}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Quarto: 4 po por noite. Suíte: 12 po. A Suíte Imperial “é oferecida”.</li><li>Do balcão ao jardim são 10 pés de queda.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Cada quarto tem uma taça de âmbar na cabeceira. Virada de boca para baixo, coberta ou fora do quarto, ela não ouve nada.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 3600,
+    "y": 2736
+   }
+  },
+  {
+   "id": "imperial",
+   "nome": "Suíte Imperial (Lorde Malvric Thornvale)",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Suíte de honra</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">Antecâmara com guardas, salão com as sete gaiolas, quarto de dossel e banho: o hóspede que acha que é paparicado.</p><p>A porta abre para um salão que alguém esvaziou pela metade para caber outra coisa: sete gaiolas douradas, cada uma sobre um círculo de runas aceso, cada uma com algo vivo e de cor errada dentro. No meio, uma mesa posta para quatro, e um lorde que não se levanta.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Suíte Imperial (Lorde Malvric Thornvale)",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/imperial.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Antecâmara com guardas, salão com as sete gaiolas, quarto de dossel e banho: o hóspede que acha que é paparicado.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Suíte de honra</td></tr><tr><th>Quem cuida</th><td>Lorde Malvric Thornvale (e a guarda dele, não a da casa)</td></tr><tr><th>Horário</th><td>Sempre guardada</td></tr><tr><th>Quem frequenta</th><td>O lorde, a comitiva, quem ele convida</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">A porta abre para um salão que alguém esvaziou pela metade para caber outra coisa: sete gaiolas douradas, cada uma sobre um círculo de runas aceso, cada uma com algo vivo e de cor errada dentro. No meio, uma mesa posta para quatro, e um lorde que não se levanta.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Salão com lareira, mesa de toalha azul, tapete roxo e as gaiolas; antecâmara; quarto com cama de leões e pele de urso; banho com banheira e biombo; o cubículo do escrivão.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Asas, arranhões, um corvo que repete frases.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Feno, almíscar, perfume para disfarçar os dois.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Lorde Malvric Thornvale}}</li><li>{{ator:Pimm Tallowick (Grisk Vhol disfarçado)}}</li><li>{{ator:Sargento Tessaly Brenn}}</li><li>{{ator:Soldado Kaeth (Malvric II disfarçado)}}</li><li>{{ator:Guarda da Casa Thornvale}}</li><li>{{ator:Ossen (guarda Thornvale)}}</li><li>{{ator:Guarda da Taça — Ysa Corwen}}</li><li>{{ator:Pseudodragão cor de cobre (gaiola 1)}}</li><li>{{ator:Pixie de asas rasgadas (gaiola 2)}}</li><li>{{ator:Filhote de cão intermitente (gaiola 3)}}</li><li>{{ator:Filhote de fera deslocadora (gaiola 4)}}</li><li>{{ator:Corvo que fala (gaiola 5)}}</li><li>{{ator:Sapo de cristal (gaiola 6)}}</li><li>{{ator:Raposa prateada (gaiola 7)}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>As gaiolas são cobertas com veludo à noite. Cada uma barra o passo.</li><li>É neste salão que fica o cofre com o contrato e a cláusula secreta.</li><li>Seis guardas Thornvale, mais a Tessaly e o “Kaeth”: não respondem à casa, e a casa não gosta disso.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O Malvric acha que é o hóspede de honra. Está sendo avaliado: a taça da cabeceira dele é a mais ouvida da casa. O “Soldado Kaeth” é o filho dele disfarçado.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Abrir uma gaiola</b><span class=\"aw-chip \">Nível baixo · 1–4</span></div><p>Syllene paga, ou deve um favor, a quem soltar uma criatura sem que o lorde saiba quem foi.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O contrato</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>A cláusula secreta está no cofre do salão, entre sete bichos que fazem barulho.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 1788,
+    "y": 1686
+   }
+  },
+  {
+   "id": "topazio",
+   "nome": "Suíte Topázio",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Suíte</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">Cama de casal, lareira, banheira branca atrás do biombo e uma mesinha de chá junto à janela.</p><p>Parquet de nogueira, um tapete âmbar e creme, cama larga com colcha ocre e, na cabeceira, uma taça de âmbar com água fresca.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Cama de casal, lareira, banheira branca atrás do biombo e uma mesinha de chá junto à janela.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Suíte</td></tr><tr><th>Quem cuida</th><td>A casa</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>Barão Ostric Vane, hóspede permanente</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Parquet de nogueira, um tapete âmbar e creme, cama larga com colcha ocre e, na cabeceira, uma taça de âmbar com água fresca.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Cama com criados-mudos, lareira de mármore, banheira e biombo, guarda-roupa, poltrona, mesa de chá.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>A lenha estalando.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Linho, macieira, sabão.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Barão Ostric Vane (hóspede)}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>A lareira divide a parede com a da Suíte Granada: ouve-se uma da outra pelo fundo.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>A conta do Barão nunca chega: ele assinou sentenças úteis à Liga quando era juiz.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 4650,
+    "y": 2160
+   }
+  },
+  {
+   "id": "granada",
+   "nome": "Suíte Granada",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Suíte</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">A gêmea da Topázio, em vinho e ouro, quase sempre vaga para quem a casa quer por perto.</p><p>Igual à vizinha, em vermelho: tapete redondo dourado, colcha vinho, a mesma taça na cabeceira.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">A gêmea da Topázio, em vinho e ouro, quase sempre vaga para quem a casa quer por perto.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Suíte</td></tr><tr><th>Quem cuida</th><td>A casa</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>Hóspedes que o gerente quer ouvir de perto</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Igual à vizinha, em vermelho: tapete redondo dourado, colcha vinho, a mesma taça na cabeceira.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Cama, lareira, banheira e biombo, guarda-roupa, poltrona, mesa de chá.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>O vizinho, pelo fundo da lareira.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Linho e cera.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>É o quarto que a casa oferece ao grupo, se quiser ouvi-lo.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Quem dorme aqui é ouvido pelos dois lados: pela taça e pela lareira do Barão.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 5500,
+    "y": 2160
+   }
+  },
+  {
+   "id": "quartos",
+   "nome": "Quartos das Alas",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Quartos de hóspedes</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">Quatro quartos grandes, dois por ala, cada um com cama, lareira, banheira e a taça na cabeceira.</p><p>Portas pesadas ao longo dos corredores de passadeira. Por dentro, todos se parecem: cama de casal, lareira, tapete, uma banheira branca, cômoda com flores e uma mesinha de chá.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Quatro quartos grandes, dois por ala, cada um com cama, lareira, banheira e a taça na cabeceira.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Quartos de hóspedes</td></tr><tr><th>Quem cuida</th><td>A casa</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>Hóspedes pagantes</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Portas pesadas ao longo dos corredores de passadeira. Por dentro, todos se parecem: cama de casal, lareira, tapete, uma banheira branca, cômoda com flores e uma mesinha de chá.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Cama com criados-mudos, lareira, banheira, cômoda, tapete, mesa de chá.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Silêncio de tapete grosso.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Linho passado e lenha.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Hóspede da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>4 po por noite, com o desjejum.</li><li>As janelas dão para a rua (alas) ou para o jardim; são 10 pés até o chão.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>A taça da cabeceira escuta. O criado que “aparece antes de ser chamado” foi avisado pelo Olho.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 2820,
+    "y": 3990
+   }
+  },
+  {
+   "id": "copa1",
+   "nome": "Copa do Andar e Rouparia",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Serviço</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">Onde chega a escada de serviço: bancada, armários de roupa de cama e o lance que continua para cima.</p><p>Laje no chão, uma bancada com jarras e taças de latão, dois armários altos de roupa branca e o poço da escada de serviço.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Onde chega a escada de serviço: bancada, armários de roupa de cama e o lance que continua para cima.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Serviço</td></tr><tr><th>Quem cuida</th><td>Os criados do andar</td></tr><tr><th>Horário</th><td>Sempre</td></tr><tr><th>Quem frequenta</th><td>Criados</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p0\">Seguro</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Laje no chão, uma bancada com jarras e taças de latão, dois armários altos de roupa branca e o poço da escada de serviço.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Escada de serviço, bancada, armários.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Louça, passos na escada.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Sabão e goma.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Criada da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>A escada de serviço desce à entrada de serviço e sobe à copa do Clube.</li></ul></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 2400,
+    "y": 4560
+   }
+  },
+  {
+   "id": "antessala",
+   "nome": "Antessala do Clube e Casacos",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Antessala</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">O criado de luvas, o guarda-casacos e a escada que os hóspedes não sobem.</p><p>Um cômodo discreto de parquet, sem tapete. Um criado de luvas brancas ao lado de uma escada de nogueira; atrás dele, um guarda-casacos. Ele sorri para todos e só dá passagem a alguns.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">O criado de luvas, o guarda-casacos e a escada que os hóspedes não sobem.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Antessala</td></tr><tr><th>Quem cuida</th><td>O criado de luvas</td></tr><tr><th>Horário</th><td>Sempre</td></tr><tr><th>Quem frequenta</th><td>Sócios do Clube, convidados do gerente</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Um cômodo discreto de parquet, sem tapete. Um criado de luvas brancas ao lado de uma escada de nogueira; atrás dele, um guarda-casacos. Ele sorri para todos e só dá passagem a alguns.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Escada do Clube, plantas, o armário de casacos num cômodo ao lado.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Nada.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Madeira encerada.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Criada da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>A Escada do Clube é o caminho “oficial” do 1º para o 2º andar: só sócios ou convidados do gerente.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O criado de luvas conhece os quarenta sócios de rosto. Um casaco de sócio, tirado do guarda-casacos, engana o criado de longe e nunca de perto.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 4740,
+    "y": 4560
+   }
+  },
+  {
+   "id": "poco1",
+   "nome": "Poço do Caracol",
+   "pasta": "1º andar — os hóspedes",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Passagem secreta</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 1º andar</span></div><p class=\"aw-resumo\">O caracol do gerente passa por aqui dentro da parede, sem porta.</p><p>Não há como entrar: para quem está no andar, é só uma parede grossa no canto sudeste.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">O caracol do gerente passa por aqui dentro da parede, sem porta.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Passagem secreta</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>Ninguém</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Não há como entrar: para quem está no andar, é só uma parede grossa no canto sudeste.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Visto de cima, a escada caracol de pedra passando.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Passos na pedra, se alguém estiver subindo.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Poeira.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Quem sobe pelo caracol do térreo vai direto ao 2º andar.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Encostar o ouvido na parede da rouparia dos casacos, à meia-noite, é ouvir o Gholesh subir.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "1º andar",
+    "x": 5700,
+    "y": 4560
+   }
+  },
+  {
+   "id": "vestibulo",
+   "nome": "Vestíbulo do Clube",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Vestíbulo</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">A chegada da Escada do Clube: mármore, um tapete roxo com a taça, uma poltrona e nenhuma janela aberta.</p><p>No alto da escada o som de fora some. Mármore claro, um tapete roxo, uma cômoda com flores, uma poltrona. Um relógio bate em algum lugar e não está em parede nenhuma.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">A chegada da Escada do Clube: mármore, um tapete roxo com a taça, uma poltrona e nenhuma janela aberta.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Vestíbulo</td></tr><tr><th>Quem cuida</th><td>A casa</td></tr><tr><th>Horário</th><td>Quando o Clube abre</td></tr><tr><th>Quem frequenta</th><td>Sócios</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p1\">Baixo</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">No alto da escada o som de fora some. Mármore claro, um tapete roxo, uma cômoda com flores, uma poltrona. Um relógio bate em algum lugar e não está em parede nenhuma.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Poço da escada, tapete roxo, cômoda, poltrona, plantas.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>O tique-taque sem relógio.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Resina e tinta.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Guarda da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Daqui: o corredor leste do Clube e, ao sul, o patamar do caracol.</li></ul></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 5040,
+    "y": 4780
+   }
+  },
+  {
+   "id": "patamar",
+   "nome": "Patamar do Caracol",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Passagem secreta</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Onde o caracol do gerente chega: laje, uma tocha dourada e um cavaleiro de pedra.</p><p>Um cômodo de laje cinzenta. No chão, um poço redondo com aro dourado e degraus claros descendo em leque. Uma estátua de cavaleiro num canto e um porta-tochas apagado.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Onde o caracol do gerente chega: laje, uma tocha dourada e um cavaleiro de pedra.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Passagem secreta</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>O gerente e o Gholesh</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Um cômodo de laje cinzenta. No chão, um poço redondo com aro dourado e degraus claros descendo em leque. Uma estátua de cavaleiro num canto e um porta-tochas apagado.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Poço do caracol, estátua, porta-tochas.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Vento subindo do poço.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Pedra fria.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Encostar na escada leva direto ao cofre do térreo.</li><li>A parede norte tem uma passagem secreta (pano de parede que desliza) para o Gabinete, atrás da estante.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>É por aqui que o Gholesh chega ao gabinete à meia-noite, sem passar por guarda nenhum.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 5700,
+    "y": 4560
+   }
+  },
+  {
+   "id": "clube",
+   "nome": "Salão do Clube",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Sala de jantar privada</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Onde quarenta sócios jantam bem e renegociam: ninguém aqui paga em ouro.</p><p>Uma mesa comprida de toalha azul, oito lugares postos, candelabros, um assado, frutas. Lareira a oeste, um aparador com flores. É a sala mais agradável da casa e a mais cara.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Onde quarenta sócios jantam bem e renegociam: ninguém aqui paga em ouro.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Sala de jantar privada</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>Jantares do Clube</td></tr><tr><th>Quem frequenta</th><td>Sócios: quem deve à Liga e quem ganha com isso</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Uma mesa comprida de toalha azul, oito lugares postos, candelabros, um assado, frutas. Lareira a oeste, um aparador com flores. É a sala mais agradável da casa e a mais cara.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Mesa posta, lareira, aparador, vitral para a rua.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Talheres, vozes baixas, o relógio.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Assado, vinho velho, resina.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Honra Kinnabari}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Paga-se com votos no conselho, licenças, terrenos, silêncio, um filho empregado no lugar certo.</li><li>Cada acordo fechado aqui vira uma linha no Livro-Razão de Trilhoeste.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Honra Kinnabari, a tecelã mais nova, é honrada a ponto de os colegas temerem que ela os traia se vir a verdade.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Um lugar à mesa</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Ser convidado para jantar no Clube é ser avaliado. Recusar também tem preço.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 1452,
+    "y": 3060
+   }
+  },
+  {
+   "id": "ambar",
+   "nome": "Sala de Âmbar",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Salão da Liga</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Sob o domo: a Mesa das Dívidas com o mapa de Westruun, o Espelho do Milagreiro e o âmbar com coisas presas.</p><p>A luz desce do domo e tudo fica cor de mel. No piso, uma rosa dos ventos de mármore negro e âmbar. No centro, uma mesa redonda cujo tampo é a cidade inteira, com uma peça para cada devedor. Ao longo das paredes, blocos de âmbar em pedestais: dentro de um, uma chave; de outro, um anel; de outro, uma pena. Num estrado ao norte, de pé contra a parede, um espelho mais alto que um homem, de moldura dourada: ele não mostra a sala, mostra um céu de estrelas. No alto da moldura, uma máscara de metal claro, de olhos fechados e sem boca.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Sala de Âmbar",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/ambar_v3.webp"
+    },
+    {
+     "tipo": "image",
+     "nome": "O Milagreiro no Espelho",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/ambar_evento.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Sob o domo: a Mesa das Dívidas com o mapa de Westruun, o Espelho do Milagreiro e o âmbar com coisas presas.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Salão da Liga</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré, tecelão da Liga em Trilhoeste</td></tr><tr><th>Horário</th><td>Fechada; abre para o conselho da Liga</td></tr><tr><th>Quem frequenta</th><td>Tecelões, o gerente</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p4\">Mortal</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">A luz desce do domo e tudo fica cor de mel. No piso, uma rosa dos ventos de mármore negro e âmbar. No centro, uma mesa redonda cujo tampo é a cidade inteira, com uma peça para cada devedor. Ao longo das paredes, blocos de âmbar em pedestais: dentro de um, uma chave; de outro, um anel; de outro, uma pena. Num estrado ao norte, de pé contra a parede, um espelho mais alto que um homem, de moldura dourada: ele não mostra a sala, mostra um céu de estrelas. No alto da moldura, uma máscara de metal claro, de olhos fechados e sem boca.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Domo de vidro âmbar, Mesa das Dívidas com nove cadeiras, Espelho do Milagreiro, quatro porta-tochas dourados, duas lareiras, sofás, os blocos de âmbar, a placa grande na parede leste.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>O relógio, mais alto aqui.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Resina quente.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Mago de Plantão da Liga}}</li><li>{{ator:Guarda da Taça — Garrick Holt}}</li><li>{{ator:O Milagreiro}}</li><li>{{ator:Penhor, o adranach do Aelis}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>O ESPELHO QUEBRA no fim da fala do Milagreiro (o vidro estilhaçado aparece no mapa e o botão fica como porta quebrada). Quebrado, ele não mostra mais nada e não desperta. Para consertar: Shift + clique no botão em frente ao estrado.</li><li>O ESPELHO EM COMBATE (gancho “O ataque”): o Milagreiro age na contagem 20 de iniciativa, uma magia por rodada, saindo do vidro (use a ficha dele; CD 17, +9 para acertar): Relâmpago em linha a partir do Espelho, Cone de Frio da moldura, Banimento (o alvo é puxado para dentro do céu de estrelas), Muralha de Energia fechando as portas, Contramágica como reação. Ele só enxerga o que o Espelho “vê”: quem fica atrás de um bloco de âmbar, de uma lareira ou debaixo da mesa tem cobertura total.</li><li>CALAR O ESPELHO: o vidro tem CA 15, 60 PV, imunidade a dano psíquico e de veneno e resistência a tudo que não seja dano de concussão ou de energia. Cobri-lo (uma toalha, um tapete: ação, e Força CD 13 se estiver sob fogo) corta a visão dele. Quebrado, cada caco mostra um olho por uma rodada e depois só o teto. Dissipar Magia (CD 19) cala o Espelho por 1 minuto.</li><li>Nos blocos de âmbar: insetos, moedas, uma chave, um anel de casamento, a pena com que Zimmerset assinou as recompensas. Cada um lembra um acordo.</li><li>A mesa barra o passo. Quem cai pelo domo cai em cima do mapa.</li><li>As peças sobre o mapa marcam onde mora cada devedor.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>É pelo Espelho que o Milagreiro aparece. Quando o grupo entra, a máscara do alto da moldura abre os olhos e as estrelas do vidro se juntam numa figura de manto de luz e máscara de mitral (o token “O Milagreiro” está oculto diante do Espelho: revele-o). Ele já sabia que viriam, e escolhe: uma mensagem, uma missão ou um ataque (ver os ganchos). Os porta-tochas são só estátuas. Se alguém passar das portas sem o Aelis, o Penhor vem da Câmara do Círculo em uma rodada. O Aelis só ouve o Milagreiro de pé diante do Espelho, e para ele a voz não vem há três meses; ele está decidindo sozinho e chamando de ordens. A placa grande de âmbar da parede leste é uma porta secreta que desliza: atrás dela fica a Câmara do Círculo.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O Espelho: a mensagem (gatilho, botão e voz)</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Dispara sozinho quando um personagem de jogador entra na sala, ou quando você clica no botão: a porta secreta em frente ao estrado, que só o mestre vê (ou a macro “Espelho”). A sala escurece, uma luz azul acende no vidro, a tela de todos pisca e treme, o token do Milagreiro aparece e a voz dele toca para a mesa inteira (1 min 40 s), com as falas saindo no chat no mesmo tempo. Ele não sabe com quem está falando e tem pressa: “Eu não tenho muito tempo, então quem quer que esteja aí, por favor, ouça.” O que ele diz: (1) Umbrasyl apodrece debaixo do Monte Sombra, e o que escorre dela não é só veneno, é tempo; o sangue abriu a pedra e nela cresceu um cristal que faz as horas andarem para trás (o dunamante). Alguém está tirando esse cristal de lá. (2) Ele mandou três dos seus descobrirem quem; nenhum voltou, e o que voltou no lugar deles está subindo a montanha dele agora, e conhece as portas. (3) Ele não pode ir: se soltar o que está segurando, o Palácio, talvez Exandria inteira, cai antes do amanhecer. E não pode mandar ninguém que lhe deva alguma coisa, porque não sabe mais quem ainda é dele. (4) “Vocês não me devem nada, mas por favor, eu imploro: me ajudem com esse milagre.” (5) Aí ele vê o Seraph: “Espera, você. Essa máscara. Eu conheço esse metal. Ele é m—”. Um ESTRONDO do outro lado do vidro, a luz fica vermelha, ele olha para trás e grita “Agora não. AGORA NÃO—”, e a ligação cai. O que chegou até ele fica para você decidir. Clicar no botão outra vez apaga tudo e rearma.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O Espelho: a missão</b><span class=\"aw-chip \">Nível alto · 11+</span></div><p>Ele oferece a moeda sem preço: apagar uma linha do Livro-Razão, a de um deles ou a de alguém que amam. Em troca quer uma coisa: o Livro-Razão trazido até o Espelho; o Aelis posto de joelhos diante do vidro; ou o cálice verdadeiro dos Brannoch. Quem aceita sai com uma estrela pequena marcada na palma: o Penhor passa a ignorá-lo, e a Honra Kinnabari reconhece a marca na hora.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O Espelho: o ataque</b><span class=\"aw-chip \">Nível alto · 11+</span></div><p>Se recusarem com insolência, tentarem quebrar o vidro ou já tiverem ferido a Liga, ele ataca através do Espelho, sem estar na sala (regras em Detalhes úteis). Ele não quer matá-los: quer ver o que fazem. No fim da 3ª rodada, ou quando o primeiro cair, diz “Suficiente” e o vidro apaga. Se quebrarem o Espelho, a Liga inteira fica sabendo quem foi.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>A peça com o nome deles</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Há uma peça nova na mesa, em cima da casa onde o grupo mora ou da taverna que frequenta.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O que o âmbar guarda</b><span class=\"aw-chip \">Nível alto · 11+</span></div><p>Uma das coisas presas no âmbar é maior do que deveria e não é deste lado do mar.</p></div><h2>Rumores (role 1d4)</h2><table class=\"aw-rumores\"><tbody><tr><td class=\"aw-d\">1</td><td>O espelho do estrado não reflete ninguém.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-v\">Verdade</span></td></tr><tr><td class=\"aw-d\">2</td><td>Quem olha demais para o espelho ouve o próprio nome.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-v\">Verdade</span></td></tr><tr><td class=\"aw-d\">3</td><td>Há uma porta que ninguém vê.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-v\">Verdade</span></td></tr><tr><td class=\"aw-d\">4</td><td>A mesa mostra onde cada pessoa da cidade está.</td><td class=\"aw-vf\"><span class=\"aw-chip aw-f\">Falso</span></td></tr></tbody></table></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 3600,
+    "y": 2610
+   }
+  },
+  {
+   "id": "escribas",
+   "nome": "Sala dos Escribas",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Escritório</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Quatro escrivaninhas, quatro escribas, e tudo o que a casa ouve passado a limpo.</p><p>Quatro mesas iguais, quatro escribas iguais, penas arranhando sem parar. Ninguém levanta os olhos.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Quatro escrivaninhas, quatro escribas, e tudo o que a casa ouve passado a limpo.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Escritório</td></tr><tr><th>Quem cuida</th><td>O escriba-mor</td></tr><tr><th>Horário</th><td>Dia e noite, em turnos</td></tr><tr><th>Quem frequenta</th><td>Escribas</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Quatro mesas iguais, quatro escribas iguais, penas arranhando sem parar. Ninguém levanta os olhos.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Escrivaninhas com mapas e papéis, cadeiras, luz de lustre.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Penas, páginas, o relógio.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Tinta e resina.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Escriba do Olho}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Os escribas não lutam: gritam, e a sala da guarda fica a dois corredores.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O que sai do Olho de Âmbar vem para cá em rascunho e daqui vai para o Arquivo, limpo e datado.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 1704,
+    "y": 2520
+   }
+  },
+  {
+   "id": "arquivo",
+   "nome": "Arquivo das Dívidas",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Arquivo</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Seis estantes, um púlpito e o Livro-Razão de Trilhoeste.</p><p>Estantes escuras em três fileiras, com um corredor no meio. No fundo, sozinho num púlpito sob uma luz âmbar, um livro grosso de capa de couro com cantoneiras de ouro.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Arquivo das Dívidas",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/arquivo.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Seis estantes, um púlpito e o Livro-Razão de Trilhoeste.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Arquivo</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>Trancado</td></tr><tr><th>Quem frequenta</th><td>O gerente; um escriba de confiança</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p3\">Alto</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Estantes escuras em três fileiras, com um corredor no meio. No fundo, sozinho num púlpito sob uma luz âmbar, um livro grosso de capa de couro com cantoneiras de ouro.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Seis estantes de registros, o púlpito com o Livro-Razão.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Papel, e o próprio coração.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Couro, poeira, resina.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>O Livro-Razão tem a dívida de cada conselheiro: o que deve, a quem, e o que já pagou em votos.</li><li>As estantes barram o passo e tapam a visão: bom lugar para se esconder, ruim para correr.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O 2º andar não é um clube: é onde fica este livro. Uma página dele derruba um conselheiro; o livro inteiro derruba o conselho, ou quem o carrega.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Uma página</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Alguém pagou adiantado por uma única página. A tabaxi ainda não achou o caminho.</p></div><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>O livro todo</b><span class=\"aw-chip \">Nível alto · 11+</span></div><p>Roubar, copiar ou queimar o Livro-Razão: três aventuras diferentes com o mesmo cofre.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 1704,
+    "y": 1160
+   }
+  },
+  {
+   "id": "penhores",
+   "nome": "Câmara dos Penhores",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Depósito de penhores</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">O que os devedores deixaram como garantia: baús abertos, estantes e um bloco de âmbar com uma chave.</p><p>Ardósia no chão, estantes nas paredes e três baús abertos transbordando: joias, escrituras, uma espada de família, um anel de elfo.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">O que os devedores deixaram como garantia: baús abertos, estantes e um bloco de âmbar com uma chave.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Depósito de penhores</td></tr><tr><th>Quem cuida</th><td>Madame Corvelle (o que entra) e o Aelis (o que sai)</td></tr><tr><th>Horário</th><td>Trancada</td></tr><tr><th>Quem frequenta</th><td>Ninguém sem o gerente</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p3\">Alto</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Ardósia no chão, estantes nas paredes e três baús abertos transbordando: joias, escrituras, uma espada de família, um anel de elfo.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Baús com moedas e joias, estantes, um bloco de âmbar com uma chave dentro.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Nada.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Metal e pó.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Alarme arcano na porta.</li><li>O anel de Caelum Virelle está aqui.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>A chave presa no âmbar abre o cofre do salão da Suíte Imperial: a casa a tomou como garantia do Malvric.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 5400,
+    "y": 2430
+   }
+  },
+  {
+   "id": "circulo",
+   "nome": "Câmara do Círculo",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Câmara secreta</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">A saída da Liga: uma sala nua de mármore negro, quatro porta-tochas e oito pedras de runa em roda.</p><p>Atrás da placa de âmbar, uma sala sem janela. Mármore negro com veios dourados, quatro porta-tochas, e no chão oito pedras pequenas em círculo, que brilham lilás quando alguém chega perto. No meio, nada. Ainda.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "Câmara do Círculo",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/circulo.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">A saída da Liga: uma sala nua de mármore negro, quatro porta-tochas e oito pedras de runa em roda.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Câmara secreta</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>Só tecelões</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p4\">Mortal</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Atrás da placa de âmbar, uma sala sem janela. Mármore negro com veios dourados, quatro porta-tochas, e no chão oito pedras pequenas em círculo, que brilham lilás quando alguém chega perto. No meio, nada. Ainda.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Quatro porta-tochas, oito pedras de runa em círculo.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Um zumbido que se sente nos dentes.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Ozônio.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Penhor, o adranach do Aelis}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>É aqui que o Penhor fica deitado quando não está na dimensão de bolso: uma fera alada de energia fúcsia e estrelas, do tamanho de uma carruagem (o token está oculto no lugar).</li><li>O círculo não está desenhado: é conjurado entre as pedras por quem sabe a sequência.</li><li>A única entrada é a placa de âmbar que desliza na parede leste da Sala de Âmbar.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>Um círculo de teleporte particular, não registrado, a duzentos passos da Reserva Cobalto (o único círculo oficial da cidade). Sozinho, é um escândalo capaz de derrubar a Liga em Westruun.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Duzentos passos</b><span class=\"aw-chip \">Nível alto · 11+</span></div><p>Provar à Reserva Cobalto que o círculo existe: é preciso vê-lo aceso, e sair vivo para contar.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 5160,
+    "y": 1120
+   }
+  },
+  {
+   "id": "olho",
+   "nome": "O Olho de Âmbar",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Sala de escuta</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Um bloco de âmbar do tamanho de um barril, e alguém anotando o que as taças da casa ouvem.</p><p>No centro de um piso de mosaico, sobre um pé dourado, uma esfera de âmbar escuro do tamanho de um barril. Dentro dela, se a gente olha demais, alguma coisa se mexe: bocas. Numa mesa grande, virado para a esfera, um homem escreve sem parar.</p></div>"
+    },
+    {
+     "tipo": "image",
+     "nome": "O Olho de Âmbar",
+     "src": "modules/arcano-taca-de-ambar/assets/locais/olho.webp"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Um bloco de âmbar do tamanho de um barril, e alguém anotando o que as taças da casa ouvem.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Sala de escuta</td></tr><tr><th>Quem cuida</th><td>Tamsel Orrin, o Vigia do Olho</td></tr><tr><th>Horário</th><td>Dia e noite</td></tr><tr><th>Quem frequenta</th><td>O Vigia e os escribas</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p3\">Alto</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">No centro de um piso de mosaico, sobre um pé dourado, uma esfera de âmbar escuro do tamanho de um barril. Dentro dela, se a gente olha demais, alguma coisa se mexe: bocas. Numa mesa grande, virado para a esfera, um homem escreve sem parar.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>A esfera de âmbar, o mosaico de taças em volta, uma escrivaninha grande.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Sussurros dentro do âmbar, um por cima do outro.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Resina quente e tinta.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Tamsel Orrin, o Vigia do Olho}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Qualquer conversa perto de uma taça chega aqui com alguns minutos de atraso: o tempo de anotar.</li><li>Taça virada, coberta ou fora do quarto não ouve.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O foco de todas as taças é o cálice dos Brannoch, no nicho do patamar da escadaria. Sem ele, o Olho fica cego.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>Cegar o Olho</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Tirar o cálice do nicho por uma hora dá ao grupo uma hora sem ouvidos na casa inteira, e o Odo de aliado.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 4830,
+    "y": 3060
+   }
+  },
+  {
+   "id": "gabinete",
+   "nome": "Gabinete do Gerente (o verdadeiro)",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Gabinete</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Onde o Aelis trabalha de verdade: escrivaninha, lareira, tapete azul e uma estante que não é parede.</p><p>Maior e mais gasto que o escritório do térreo. A escrivaninha tem marcas de copo; a lareira está sempre acesa; a estante da parede sul é comprida demais para um homem só.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Onde o Aelis trabalha de verdade: escrivaninha, lareira, tapete azul e uma estante que não é parede.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Gabinete</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>—</td></tr><tr><th>Quem frequenta</th><td>O gerente e, à meia-noite, o Gholesh</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p3\">Alto</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Maior e mais gasto que o escritório do térreo. A escrivaninha tem marcas de copo; a lareira está sempre acesa; a estante da parede sul é comprida demais para um homem só.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Escrivaninha com cadeiras, lareira, poltrona, tapete azul, a estante comprida ao sul.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>O relógio, a lenha.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Tinta, conhaque, resina.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Aelis Venmaré}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Atrás da estante, na parede sul, uma passagem secreta desliza e dá no patamar do caracol.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>O Aelis é um tecelão da Liga. Faz três meses que a voz do Milagreiro não fala com ele, e ele não contou a ninguém. O Espiráleo Gholesh (o Ulf, da Sunkissed) sobe aqui quando o térreo fecha.</p></div></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Ganchos e rumores",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><h2>Ganchos de aventura</h2><div class=\"aw-gancho\"><div class=\"aw-gancho-t\"><b>À meia-noite</b><span class=\"aw-chip \">Nível médio · 5–10</span></div><p>Estar no gabinete quando o Gholesh chega: é a prova de que a Fivela e a Liga dormem na mesma cama.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 4830,
+    "y": 3990
+   }
+  },
+  {
+   "id": "dourado",
+   "nome": "Quarto Dourado",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Quarto de hóspede forçado</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Um quarto lindo com grade dourada na janela: a casa o chama de cortesia.</p><p>Tudo aqui é ouro velho: o piso, a colcha, o tapete. Cama de leões entalhados, uma banheira branca, uma poltrona, chá servido. A janela tem uma grade dourada trabalhada como renda, e não abre.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Um quarto lindo com grade dourada na janela: a casa o chama de cortesia.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Quarto de hóspede forçado</td></tr><tr><th>Quem cuida</th><td>Aelis Venmaré</td></tr><tr><th>Horário</th><td>Trancado por fora</td></tr><tr><th>Quem frequenta</th><td>Quem a casa quer guardar “pela segurança da pessoa”</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Tudo aqui é ouro velho: o piso, a colcha, o tapete. Cama de leões entalhados, uma banheira branca, uma poltrona, chá servido. A janela tem uma grade dourada trabalhada como renda, e não abre.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Cama de leões, banheira, poltrona, mesa de chá, tapete, a grade da janela.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Nada de fora.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Flores e resina.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>É o aposento que o Aelis oferece para a noiva, no lugar da suíte do Malvric.</li></ul><h2>Segredo (só o mestre)</h2><div class=\"aw-segredo\"><p>É uma cela. A taça da cabeceira nunca é recolhida.</p></div></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 1872,
+    "y": 4260
+   }
+  },
+  {
+   "id": "guarda",
+   "nome": "Sala da Guarda",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Posto de guarda</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">Uma mesa de cartas, um armário de armas e o guarda que vigia a porta de ferro.</p><p>Laje no chão, um armário alto, uma mesa redonda de feltro com duas cadeiras e um baralho pela metade.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">Uma mesa de cartas, um armário de armas e o guarda que vigia a porta de ferro.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Posto de guarda</td></tr><tr><th>Quem cuida</th><td>O sargento da guarda da casa</td></tr><tr><th>Horário</th><td>Sempre um de plantão</td></tr><tr><th>Quem frequenta</th><td>Guardas da casa, os dois magos mercenários</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Laje no chão, um armário alto, uma mesa redonda de feltro com duas cadeiras e um baralho pela metade.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Mesa de cartas, armário.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Cartas batendo na mesa.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Couro e óleo de arma.</p></div></div><h2>Quem está aqui</h2><ul class=\"aw-lista\"><li>{{ator:Guarda da Taça}}</li></ul><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Oito guardas de libré na casa, com bastão e espada curta; dois magos de plantão neste andar.</li><li>O alarme da porta de ferro da escada de serviço toca aqui.</li></ul></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 2400,
+    "y": 4780
+   }
+  },
+  {
+   "id": "copa2",
+   "nome": "Copa do Clube",
+   "pasta": "2º andar — o Clube do Âmbar",
+   "paginas": [
+    {
+     "tipo": "text",
+     "nome": "Descrição",
+     "gm": false,
+     "html": "<div class=\"aw-doc\"><div class=\"aw-cab\"><span class=\"aw-chip aw-tipo\">Serviço</span><span class=\"aw-chip aw-ala\">Taça de Âmbar · 2º andar</span></div><p class=\"aw-resumo\">O topo da escada de serviço: piso xadrez, bancadas e a porta de ferro.</p><p>Piso xadrez, duas bancadas com jarras de latão e o último lance da escada de serviço, fechado por uma porta de ferro.</p></div>"
+    },
+    {
+     "tipo": "text",
+     "nome": "Guia do mestre",
+     "gm": true,
+     "html": "<div class=\"aw-doc\"><p class=\"aw-resumo\">O topo da escada de serviço: piso xadrez, bancadas e a porta de ferro.</p><table class=\"aw-fatos\"><tbody><tr><th>Tipo</th><td>Serviço</td></tr><tr><th>Quem cuida</th><td>O mordomo do Clube</td></tr><tr><th>Horário</th><td>Nos jantares do Clube</td></tr><tr><th>Quem frequenta</th><td>Criados de confiança</td></tr><tr><th>Perigo</th><td><span class=\"aw-chip aw-p2\">Moderado</span></td></tr></tbody></table><h2>Ler em voz alta</h2><blockquote class=\"aw-ler\">Piso xadrez, duas bancadas com jarras de latão e o último lance da escada de serviço, fechado por uma porta de ferro.</blockquote><h2>Sentidos</h2><div class=\"aw-sentidos\"><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-eye\"></i> Ver</h4><p>Escada de serviço, bancadas.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-ear-listen\"></i> Ouvir</h4><p>Louça; o sino do alarme, se tocar.</p></div><div class=\"aw-sent\"><h4><i class=\"fa-solid fa-wind\"></i> Cheiro</h4><p>Vinho e assado.</p></div></div><h2>Detalhes úteis</h2><ul class=\"aw-lista\"><li>Alarme arcano na porta de ferro; um guarda do lado de dentro.</li></ul></div>"
+    }
+   ],
+   "nota": {
+    "nivel": "2º andar",
+    "x": 1620,
+    "y": 4780
+   }
+  }
+ ]
+}

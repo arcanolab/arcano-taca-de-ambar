@@ -1,0 +1,39 @@
+{
+  "id": "arcano-taca-de-ambar",
+  "title": "Taça de Âmbar — Battlemap de Westruun (Arcano Lab)",
+  "description": "A Taça de Âmbar, casa de jogos e hospedaria de Westruun (Tal'Dorei), em 4 níveis nativos do Foundry v14: térreo, 1º e 2º andares e telhado com domo que quebra. Portas e janelas animadas, luzes, sons por aproximação, playlists, NPCs com ficha em português, tokens nos lugares, diários de cada cômodo com notas no mapa e o Espelho do Milagreiro com voz e efeitos. Tudo é criado no mundo por um instalador de um clique.",
+  "version": "1.0.0",
+  "url": "https://github.com/arcanolab/arcano-taca-de-ambar",
+  "manifest": "https://github.com/arcanolab/arcano-taca-de-ambar/releases/latest/download/module.json",
+  "download": "https://github.com/arcanolab/arcano-taca-de-ambar/releases/download/v1.0.0/arcano-taca-de-ambar.zip",
+  "authors": [
+    {
+      "name": "Arcano Lab"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "arcano-doors",
+        "type": "module",
+        "reason": "Quebrar e consertar o Espelho pelo botão do mapa (porta quebrada)"
+      }
+    ]
+  }
+}

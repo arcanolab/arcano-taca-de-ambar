@@ -1,0 +1,255 @@
+{
+ "reforcos": [
+  {
+   "atores": [
+    "Pimm Tallowick (Grisk Vhol disfarçado)",
+    "Grisk Vhol, agente da Cerberus (forma real do Pimm)"
+   ],
+   "versao": "nd10-v1",
+   "ficha": {
+    "system.details.cr": 10,
+    "system.attributes.hp.value": 135,
+    "system.attributes.hp.max": 135,
+    "system.attributes.hp.formula": "18d6 + 72",
+    "system.attributes.ac.calc": "flat",
+    "system.attributes.ac.flat": 16,
+    "system.attributes.spell.level": 13,
+    "system.attributes.spellcasting": "int",
+    "system.attributes.movement.walk": "30",
+    "system.attributes.senses.ranges.darkvision": 60,
+    "system.abilities.str.value": 8,
+    "system.abilities.dex.value": 16,
+    "system.abilities.con.value": 18,
+    "system.abilities.int.value": 20,
+    "system.abilities.wis.value": 15,
+    "system.abilities.cha.value": 14,
+    "system.abilities.int.proficient": 1,
+    "system.abilities.wis.proficient": 1,
+    "system.abilities.con.proficient": 1,
+    "system.skills.arc.value": 2,
+    "system.skills.his.value": 2,
+    "system.skills.dec.value": 1,
+    "system.skills.ins.value": 1,
+    "system.skills.prc.value": 1,
+    "system.skills.slt.value": 1,
+    "system.skills.acr.value": 1
+   },
+   "magias": [
+    {
+     "en": "Chill Touch",
+     "pt": "Toque Arrepiante",
+     "desc": "<p>Truque. Ataque de magia à distância (120 pés): 3d8 de dano necrótico (13º nível), e o alvo não recupera pontos de vida até o início do seu próximo turno. Morto-vivo atingido tem desvantagem para atacar você.</p>"
+    },
+    {
+     "en": "Message",
+     "pt": "Mensagem",
+     "desc": "<p>Truque. Você sussurra para uma criatura a até 120 pés; só ela ouve e pode responder no mesmo sussurro. É como o “Pimm” fala com o lorde sem ninguém notar.</p>"
+    },
+    {
+     "en": "Hideous Laughter",
+     "pt": "Riso Histérico",
+     "desc": "<p>1º nível, concentração, 1 minuto. Sabedoria ou o alvo cai no chão rindo, incapacitado. Repete o teste no fim de cada turno e quando sofre dano (com vantagem).</p>"
+    },
+    {
+     "en": "Feather Fall",
+     "pt": "Queda Suave",
+     "desc": "<p>1º nível, reação. Até cinco criaturas que estejam caindo descem a 60 pés por rodada e não sofrem dano de queda. Ele guarda uma para o domo.</p>"
+    },
+    {
+     "en": "Levitate",
+     "pt": "Levitação",
+     "desc": "<p>2º nível, concentração, 10 minutos. Constituição (se não quiser) ou a criatura ou objeto de até 500 libras sobe até 20 pés e fica suspenso. Quem está no ar só se move empurrando algo.</p>"
+    },
+    {
+     "en": "Blindness/Deafness",
+     "pt": "Cegueira/Surdez",
+     "desc": "<p>2º nível, 1 minuto, sem concentração. Constituição ou o alvo fica cego ou surdo. Repete o teste no fim de cada turno.</p>"
+    },
+    {
+     "en": "Enlarge/Reduce",
+     "pt": "Aumentar/Reduzir",
+     "desc": "<p>2º nível, concentração, 1 minuto. Dobra ou reduz à metade o tamanho de uma criatura ou objeto. Reduzido: desvantagem em Força e −1d4 de dano com armas. Ele reduz o guarda que barra a porta.</p>"
+    },
+    {
+     "en": "Magic Mouth",
+     "pt": "Boca Mágica",
+     "desc": "<p>2º nível, ritual. Uma boca aparece num objeto e repete um recado de até 25 palavras quando uma condição se cumpre. É como ele deixa avisos para a Cerberus.</p>"
+    },
+    {
+     "en": "Slow",
+     "pt": "Lentidão",
+     "desc": "<p>3º nível, concentração, 1 minuto. Até seis criaturas num cubo de 40 pés: Sabedoria ou deslocamento pela metade, −2 na CA e em Destreza, sem reações, só uma ação OU ação bônus por turno, um ataque só. Magia com tempo de 1 ação tem 50% de chance de só sair no turno seguinte.</p>"
+    },
+    {
+     "en": "Hypnotic Pattern",
+     "pt": "Padrão Hipnótico",
+     "desc": "<p>3º nível, concentração, 1 minuto. Cubo de 30 pés: Sabedoria ou a criatura fica enfeitiçada, incapacitada e com deslocamento 0 até sofrer dano ou alguém sacudi-la com uma ação.</p>"
+    },
+    {
+     "en": "Bestow Curse",
+     "pt": "Rogar Maldição",
+     "desc": "<p>3º nível, toque, concentração, 1 minuto. Sabedoria ou o alvo sofre uma maldição à escolha dele: desvantagem em testes e resistências de um atributo; desvantagem para atacá-lo; perder o turno (Sabedoria a cada turno); ou +1d8 de dano necrótico dos ataques dele.</p>"
+    },
+    {
+     "en": "Blink",
+     "pt": "Piscar",
+     "desc": "<p>3º nível, 1 minuto. No fim de cada turno role 1d20: com 11 ou mais ele some para o Plano Etéreo e volta no início do turno seguinte, a até 10 pés de onde estava.</p>"
+    },
+    {
+     "en": "Haste",
+     "pt": "Velocidade",
+     "desc": "<p>3º nível, concentração, 1 minuto. Deslocamento em dobro, +2 na CA, vantagem em Destreza e uma ação extra limitada. Quando acaba, o alvo perde um turno.</p>"
+    },
+    {
+     "en": "Gaseous Form",
+     "pt": "Forma Gasosa",
+     "desc": "<p>3º nível, concentração, 1 hora. Vira uma nuvem: voo 10 pés, passa por frestas, resistência a dano não mágico. Não ataca nem conjura. É a saída dele por baixo da porta.</p>"
+    },
+    {
+     "en": "Dimension Door",
+     "pt": "Porta Dimensional",
+     "desc": "<p>4º nível. Teletransporta-se até 500 pés para um lugar que veja ou descreva, levando uma criatura voluntária.</p>"
+    },
+    {
+     "en": "Black Tentacles",
+     "pt": "Tentáculos Negros",
+     "desc": "<p>4º nível, concentração, 1 minuto. Quadrado de 20 pés de terreno difícil: Destreza ou 3d6 de concussão e impedido. Quem começa o turno impedido sofre 3d6. Soltar-se: Força ou Destreza contra a CD.</p>"
+    },
+    {
+     "en": "Polymorph",
+     "pt": "Metamorfose",
+     "desc": "<p>4º nível, concentração, 1 hora. Sabedoria (se não quiser) ou o alvo vira uma fera de ND igual ou menor que o nível ou ND dele. Volta ao normal com 0 PV da forma nova. Ele gosta de transformar o guerreiro em sapo.</p>"
+    },
+    {
+     "en": "Phantasmal Killer",
+     "pt": "Assassino Fantasmagórico",
+     "desc": "<p>4º nível, concentração, 1 minuto. Sabedoria ou o alvo fica amedrontado pelo pior medo dele; no fim de cada turno, Sabedoria ou 4d10 de dano psíquico. Acaba quando passa no teste.</p>"
+    },
+    {
+     "en": "Arcane Eye",
+     "pt": "Olho Arcano",
+     "desc": "<p>4º nível, concentração, 1 hora. Um olho invisível com visão no escuro de 30 pés, que ele move 30 pés por ação e passa por frestas de 1 polegada. É como ele já espiou o 2º andar.</p>"
+    },
+    {
+     "en": "Telekinesis",
+     "pt": "Telecinésia",
+     "desc": "<p>5º nível, concentração, 10 minutos. A cada turno move uma criatura (teste de Inteligência dele contra Força do alvo; +9) ou um objeto de até 1.000 libras por 30 pés. Criatura erguida fica impedida.</p>"
+    },
+    {
+     "en": "Dominate Person",
+     "pt": "Dominar Pessoa",
+     "desc": "<p>5º nível, concentração, 1 minuto. Sabedoria (vantagem se estiver em combate com ele) ou o humanoide obedece a comandos telepáticos. Novo teste cada vez que sofre dano. É assim que o lorde “concorda”.</p>"
+    },
+    {
+     "en": "Animate Objects",
+     "pt": "Animar Objetos",
+     "desc": "<p>5º nível, concentração, 1 minuto. Anima até dez objetos miúdos (ou menos, maiores), que atacam por ordem dele: dez miúdos = +8 para acertar, 1d4+4 cada. Na suíte ele anima as gaiolas e os talheres.</p>"
+    },
+    {
+     "en": "Modify Memory",
+     "pt": "Modificar Memória",
+     "desc": "<p>5º nível, concentração, 1 minuto. Sabedoria ou o alvo fica enfeitiçado e incapacitado enquanto ele reescreve até 10 minutos de uma lembrança das últimas 24 horas.</p>"
+    },
+    {
+     "en": "Arcane Hand",
+     "pt": "Mão Arcana",
+     "desc": "<p>5º nível, concentração, 1 minuto. Uma mão Grande de força (CA 20, PV iguais aos dele): soca (+9, 4d8 de energia), empurra, agarra (2d6+5 por turno esmagando) ou se interpõe como cobertura.</p>"
+    },
+    {
+     "en": "Disintegrate",
+     "pt": "Desintegrar",
+     "desc": "<p>6º nível. Raio verde, 60 pés: Destreza ou 10d6+40 de dano de energia. Quem cai a 0 PV vira pó. Destrói na hora objetos e criações de força, como uma Muralha de Energia.</p>"
+    },
+    {
+     "en": "Irresistible Dance",
+     "pt": "Dança Irresistível",
+     "desc": "<p>6º nível, concentração, 1 minuto. Sem teste no começo: o alvo dança no lugar, com desvantagem em Destreza e nos ataques, e os outros têm vantagem contra ele. Gasta a ação para tentar Sabedoria e parar.</p>"
+    },
+    {
+     "en": "Reverse Gravity",
+     "pt": "Inverter a Gravidade",
+     "desc": "<p>7º nível, concentração, 1 minuto. Cilindro de 50 pés de raio e 100 de altura: tudo o que não está preso cai para CIMA (Destreza para se agarrar a algo). Ao acabar, cai de volta. Sob o domo, quem “cai” bate no vidro.</p>"
+    },
+    {
+     "en": "Forcecage",
+     "pt": "Jaula de Energia",
+     "desc": "<p>7º nível, 1 hora, sem concentração. Uma jaula de 20 pés ou uma caixa fechada de 10 pés de força invisível. Não se dissipa. Sair por teletransporte exige Carisma contra a CD.</p>"
+    }
+   ],
+   "tracos": [
+    {
+     "name": "Chapéu do Disfarce",
+     "type": "feat",
+     "img": "icons/equipment/head/hat-pointed-wizard-purple.webp",
+     "system": {
+      "description": {
+       "value": "<p>O chapéu de mago torto é um Chapéu do Disfarce: conjura Disfarçar-se à vontade (o gnomo “Pimm Tallowick”). Engana a vista, não o toque. Inteligência (Investigação) CD 17 para perceber. Se o chapéu sair da cabeça, ou se uma algema antimagia fechar no pulso dele, o disfarce cai na hora.</p>"
+      }
+     }
+    },
+    {
+     "name": "Sondador de Dunamis",
+     "type": "feat",
+     "img": "icons/commodities/metal/fragments-steel.webp",
+     "system": {
+      "description": {
+       "value": "<p>Diapasão de latão do tamanho de um punho. Zumbe perto de dunamis (30 pés) e a ponta vira na direção da fonte. Ação bônus: ele sabe se há um dunamante na sala e quem é.</p>"
+      }
+     }
+    },
+    {
+     "name": "Resistência à Magia",
+     "type": "feat",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Tem vantagem em testes de resistência contra magias e outros efeitos mágicos.</p>"
+      }
+     }
+    },
+    {
+     "name": "Mestre da Contramágica (3/dia)",
+     "type": "feat",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Três vezes por dia conjura Contramágica como reação sem gastar espaço de magia, como se usasse um espaço de 5º nível. Guarda sempre uma para a Stela.</p>"
+      }
+     }
+    },
+    {
+     "name": "Meio Passo Adiante (recarga 5–6)",
+     "type": "feat",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Reação, quando sofre dano de um ataque que consegue ver: o tempo engasga em volta dele. Reduz o dano à metade e se teletransporta até 30 pés para um espaço desocupado que veja.</p>"
+      }
+     }
+    },
+    {
+     "name": "Plano de Fuga",
+     "type": "feat",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Contingência preparada: na primeira vez no dia em que fica com 40 PV ou menos, Porta Dimensional dispara sozinha e o leva a um lugar que ele escolheu de antemão (na Taça: o beco leste). Na rodada seguinte ele usa a pedra de envio para avisar quem guarda a Frey.</p>"
+      }
+     }
+    },
+    {
+     "name": "Olhos em Todo Lugar",
+     "type": "feat",
+     "img": "icons/svg/aura.svg",
+     "system": {
+      "description": {
+       "value": "<p>Enquanto o Olho Arcano dele estiver ativo, não pode ser surpreendido e vê o que o olho vê como ação bônus. Ele entra em toda cena já sabendo quem está armado.</p>"
+      }
+     }
+    }
+   ],
+   "conjuracao": "<p>O Grisk é um conjurador de 13º nível. A habilidade de conjuração dele é Inteligência (CD de resistência de magia 17, +9 para acertar com ataques de magia). Tem preparadas as seguintes magias de mago:</p><p>Truques (à vontade): raio de fogo, toque arrepiante, luz, mãos mágicas, mensagem, prestidigitação</p><p>1º nível (4 espaços): detectar magia, armadura arcana, mísseis mágicos, escudo arcano, riso histérico, queda suave</p><p>2º nível (3 espaços): passo nebuloso, sugestão, levitação, cegueira/surdez, aumentar/reduzir, boca mágica</p><p>3º nível (3 espaços): contramágica, bola de fogo, voo, lentidão, padrão hipnótico, rogar maldição, piscar, velocidade, forma gasosa</p><p>4º nível (3 espaços): invisibilidade maior, tempestade de gelo, porta dimensional, tentáculos negros, metamorfose, assassino fantasmagórico, olho arcano</p><p>5º nível (2 espaços): cone de frio, telecinésia, dominar pessoa, animar objetos, modificar memória, mão arcana</p><p>6º nível (1 espaço): desintegrar, dança irresistível</p><p>7º nível (1 espaço): inverter a gravidade, jaula de energia</p><p><em>Como ele luta: abre com Lentidão ou Padrão Hipnótico no grupo, isola o conjurador com Jaula de Energia ou Dança Irresistível, e usa Inverter a Gravidade onde houver teto alto. Nunca luta até o fim: ver Plano de Fuga.</em></p>",
+   "nota": "<p><em>Ficha reforçada em 19/11: ND 10, 135 PV, CA 16, conjurador de 13º nível (CD 17, +9), resistências de Int, Sab e Con. Base: Mage (SRD) com magias e traços próprios.</em></p>"
+  }
+ ]
+}

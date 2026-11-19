@@ -1,0 +1,760 @@
+{
+ "itens": [
+  {
+   "en": "Beak",
+   "pt": "Bico",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Bite",
+   "pt": "Mordida",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Claw",
+   "pt": "Garra",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Club",
+   "pt": "Clava",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Dagger",
+   "pt": "Adaga",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Hand Crossbow",
+   "pt": "Besta de mão",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Heavy Crossbow",
+   "pt": "Besta pesada",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Longbow",
+   "pt": "Arco longo",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Rapier",
+   "pt": "Rapieira",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Scimitar",
+   "pt": "Cimitarra",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Shortbow",
+   "pt": "Arco curto",
+   "desc": "<p>[[/attack extended]]. [[/damage extended]], e o alvo deve passar em um teste de resistência [[/save]] ou ficar &amp;Reference[poisoned] por 1 minuto. Se o resultado do teste for 5 ou menos, o alvo envenenado cai &amp;Reference[unconscious] pelo mesmo tempo, ou até sofrer dano ou outra criatura usar uma ação para sacudi-lo.</p>",
+   "se": null
+  },
+  {
+   "en": "Longsword",
+   "pt": "Espada longa",
+   "desc": "<p>[[/attack extended]]. [[/damage extended]], ou [[/damage average attackMode=twoHanded]] de dano se usada com as duas mãos.</p>",
+   "se": "twoHanded"
+  },
+  {
+   "en": "Longsword",
+   "pt": "Espada longa",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Spear",
+   "pt": "Lança",
+   "desc": "<p>[[/attack extended]]. [[/damage extended]] ou [[/damage average attackMode=twoHanded]] de dano se usada com as duas mãos em um ataque corpo a corpo.</p>",
+   "se": null
+  },
+  {
+   "en": "Shortsword",
+   "pt": "Espada curta",
+   "desc": "<p>Lâmina de tamanho médio, com guarda firme e cabo forrado de couro. Compensa em versatilidade o que lhe falta em alcance.</p>",
+   "se": "crossguard"
+  },
+  {
+   "en": "Shortsword",
+   "pt": "Espada curta",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Halberd",
+   "pt": "Alabarda",
+   "desc": "<p>Haste de metal com ponta de lança e lâmina em crescente. É uma arma defensiva forte: o alcance da haste deixa o guerreiro atacar de uma distância segura.</p>",
+   "se": null
+  },
+  {
+   "en": "Sting",
+   "pt": "Ferrão",
+   "desc": "<p>[[/attack extended]]. [[/damage extended]].</p><p>O alvo deve passar em um teste de resistência [[/save]] ou ficar envenenado por 1 hora. Se falhar por 5 ou mais, cai inconsciente pelo mesmo tempo, ou até sofrer dano ou outra criatura usar uma ação para sacudi-lo.</p>",
+   "se": null
+  },
+  {
+   "en": "Bastão",
+   "pt": "Bastão",
+   "desc": "<p>Um porrete simples e eficaz, de madeira com um nó grosso na ponta. Serve para moer o adversário: machuca a carne e quebra ossos.</p>",
+   "se": null
+  },
+  {
+   "en": "Bengala de porteiro",
+   "pt": "Bengala de porteiro",
+   "desc": "<p>Um porrete simples e eficaz, de madeira com um nó grosso na ponta. Serve para moer o adversário: machuca a carne e quebra ossos.</p>",
+   "se": null
+  },
+  {
+   "en": "Claws",
+   "pt": "Garras",
+   "desc": "<div class=\"rd__b rd__b--3\"><p><i>Ataque corpo a corpo com arma:</i> [[/r 1d20+11]]{+11} para acertar, um alvo, alcance 5 pés. <i>Acerto:</i> 32 ([[/damage 4d12 + 6 type=slashing]]) de dano.</p></div>",
+   "se": "1d20+11"
+  },
+  {
+   "en": "Claws",
+   "pt": "Garras",
+   "desc": "<div class=\"rd__b rd__b--3\"><p><i>Ataque corpo a corpo com arma:</i> [[/r 1d20+5]]{+5} para acertar, um alvo, alcance 5 pés. <i>Acerto:</i> 12 ([[/damage 2d8 + 3 type=slashing]]) de dano.</p></div>",
+   "se": "1d20+5"
+  },
+  {
+   "en": "Breastplate",
+   "pt": "Peitoral",
+   "desc": "<p>Uma peça de metal ajustada ao peito, usada com couro macio. Deixa pernas e braços quase sem proteção, mas guarda bem os órgãos vitais sem estorvar quem a veste.</p>",
+   "se": null
+  },
+  {
+   "en": "Chain Shirt",
+   "pt": "Camisão de malha",
+   "desc": "<p>Feito de anéis de metal entrelaçados, o camisão de malha é usado entre camadas de roupa ou couro. Protege moderadamente o tronco, e as camadas de fora abafam o som dos anéis.</p>",
+   "se": null
+  },
+  {
+   "en": "Leather Armor",
+   "pt": "Armadura de couro",
+   "desc": "<p>O peitoral e as ombreiras são de couro endurecido em óleo fervente. O resto da armadura é de materiais mais macios e flexíveis.</p>",
+   "se": null
+  },
+  {
+   "en": "Leather Armor (tiny)",
+   "pt": "Armadura de couro (miúda)",
+   "desc": "<p>O peitoral e as ombreiras são de couro endurecido em óleo fervente. O resto da armadura é de materiais mais macios e flexíveis.</p>",
+   "se": null
+  },
+  {
+   "en": "Splint Armor",
+   "pt": "Armadura de talas",
+   "desc": "<p>Tiras verticais estreitas de metal rebitadas sobre um forro de couro, usado por cima de um acolchoado de pano. Cota de malha flexível protege as juntas.</p>",
+   "se": null
+  },
+  {
+   "en": "Studded Leather Armor",
+   "pt": "Armadura de couro batido",
+   "desc": "<p>Feita de couro resistente e flexível, reforçado com rebites ou cravos bem juntos.</p>",
+   "se": null
+  },
+  {
+   "en": "Shield",
+   "pt": "Escudo",
+   "desc": "<p>Um escudo é feito de madeira ou metal e levado em uma das mãos. Empunhá-lo aumenta em 2 a sua Classe de Armadura. Só se aproveita um escudo por vez.</p>",
+   "se": "wood or metal"
+  },
+  {
+   "en": "Amphibious",
+   "pt": "Anfíbio",
+   "desc": "<p>O sapo respira ar e água.</p>",
+   "se": null
+  },
+  {
+   "en": "Arcane Leak",
+   "pt": "Vazamento Arcano",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>Quando o adranach é reduzido à metade dos seus pontos de vida máximos (85 pontos de vida), a máscara de mitral racha e a forma arcana dele começa a oscilar, criando em volta um campo de magia instável. Toda criatura que começar o turno a até 10 pés do adranach, ou entrar nessa área pela primeira vez no turno, sofre 10 ([[/damage 3d6 type=radiant]]) de dano. Além disso, a criatura que conjurar uma magia dentro dessa área deve fazer um teste de habilidade CD <span class=\"rd__dc\">14</span> com a sua habilidade de conjuração. Se falhar, a magia sai pela culatra: consome o espaço de magia e causa 3 ([[/damage 1d6 type=force]]) de dano ao conjurador para cada nível do espaço consumido.</p></div>",
+   "se": "85 hit points"
+  },
+  {
+   "en": "Arcane Leak",
+   "pt": "Vazamento Arcano",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>Quando o adranach é reduzido à metade dos seus pontos de vida máximos (30 pontos de vida), a máscara de mitral racha e a forma arcana dele começa a oscilar, criando em volta um campo de magia instável. Toda criatura que começar o turno a até 5 pés do adranach, ou entrar nessa área pela primeira vez no turno, sofre 3 ([[/damage 1d6 type=radiant]]) de dano. Além disso, a criatura que conjurar uma magia dentro dessa área deve fazer um teste de habilidade CD <span class=\"rd__dc\">10</span> com a sua habilidade de conjuração. Se falhar, a magia sai pela culatra: consome o espaço de magia e causa 3 ([[/damage 1d6 type=force]]) de dano ao conjurador para cada nível do espaço consumido.</p></div>",
+   "se": "30 hit points"
+  },
+  {
+   "en": "Force Bolts",
+   "pt": "Raios de Força",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>O adranach escolhe até quatro criaturas que consiga ver a até 60 pés. Cada alvo deve passar em um [[/save ability=dex dc=18]] &amp;Reference[rule=savingthrow]{teste de resistência} ou sofrer 28 ([[/damage 8d6 type=force]]) de dano.</p></div>",
+   "se": "up to four"
+  },
+  {
+   "en": "Force Bolts",
+   "pt": "Raios de Força",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>O adranach escolhe até duas criaturas que consiga ver a até 60 pés. Cada alvo deve passar em um [[/save ability=dex dc=13]] &amp;Reference[rule=savingthrow]{teste de resistência} ou sofrer 10 ([[/damage 3d6 type=force]]) de dano.</p></div>",
+   "se": "up to two"
+  },
+  {
+   "en": "Immutable Form",
+   "pt": "Forma Imutável",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>O adranach é imune a qualquer magia ou efeito que alteraria a sua forma.</p></div>",
+   "se": null
+  },
+  {
+   "en": "Magic Weapons",
+   "pt": "Armas Mágicas",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>Os ataques com arma do adranach são mágicos.</p></div>",
+   "se": null
+  },
+  {
+   "en": "Powerful Build",
+   "pt": "Compleição Poderosa",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>O adranach conta como um tamanho maior para calcular a capacidade de carga e o peso que consegue empurrar, arrastar ou erguer.</p></div>",
+   "se": null
+  },
+  {
+   "en": "Magic Resistance",
+   "pt": "Resistência à Magia",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>O adranach tem &amp;Reference[rule=advantage]{vantagem} em testes de resistência contra magias e outros efeitos mágicos.</p></div>",
+   "se": "The adranach"
+  },
+  {
+   "en": "Magic Resistance",
+   "pt": "Resistência à Magia",
+   "desc": "<p>O pseudodragão tem vantagem em testes de resistência contra magias e outros efeitos mágicos.</p>",
+   "se": "pseudodragon"
+  },
+  {
+   "en": "Magic Resistance",
+   "pt": "Resistência à Magia",
+   "desc": "<p>O arquimago tem vantagem em testes de resistência contra magias e outros efeitos mágicos.</p>",
+   "se": "archmage"
+  },
+  {
+   "en": "Multiattack",
+   "pt": "Ataques Múltiplos",
+   "desc": "<div class=\"rd__b rd__b--3\"><p>O adranach faz dois ataques com as garras.</p></div>",
+   "se": "The adranach"
+  },
+  {
+   "en": "Multiattack",
+   "pt": "Ataques Múltiplos",
+   "desc": "<p>O veterano faz dois ataques de [[/item .WaEunPCFG0EddNTt]]{espada longa}. Se estiver com uma [[/item .cXf5q5xw30ICGxZg]]{espada curta} em punho, pode fazer também um ataque de espada curta.</p>",
+   "se": "The veteran"
+  },
+  {
+   "en": "Multiattack",
+   "pt": "Ataques Múltiplos",
+   "desc": "<p>O espião faz dois ataques corpo a corpo.</p>",
+   "se": "The spy"
+  },
+  {
+   "en": "Multiattack",
+   "pt": "Ataques Múltiplos",
+   "desc": "<p>O batedor faz dois ataques [[/item .YDoOa6D6QDoR2Htu]]{corpo a corpo} ou dois ataques [[/item .E2fYrhLigMeVH09l]]{à distância}.</p>",
+   "se": "The scout"
+  },
+  {
+   "en": "Multiattack",
+   "pt": "Ataques Múltiplos",
+   "desc": "<p>O capitão faz três ataques corpo a corpo: dois com a [[/item .tSPkVJScEndipsFU]]{cimitarra} e um com a [[/item .mBUKIzY6aUW5Fnlm]]{adaga}. Ou faz dois ataques à distância com as adagas.</p>",
+   "se": "The captain"
+  },
+  {
+   "en": "Cunning Action",
+   "pt": "Ação Ardilosa",
+   "desc": "<p>Em cada um dos seus turnos, o espião pode usar uma ação bônus para Disparar, Desengajar ou Esconder-se.</p>",
+   "se": null
+  },
+  {
+   "en": "Sneak Attack",
+   "pt": "Ataque Furtivo",
+   "desc": "<p>O espião causa 7 (2d6) de dano extra quando acerta um alvo com um ataque com arma e tem vantagem na jogada de ataque, ou quando o alvo está a até 5 pés de um aliado do espião que não esteja incapacitado e o espião não tem desvantagem na jogada.</p>",
+   "se": null
+  },
+  {
+   "en": "Parry",
+   "pt": "Aparar",
+   "desc": "<p>O nobre soma 2 à CA contra um ataque corpo a corpo que o acertaria. Para isso, precisa ver o atacante e estar empunhando uma arma corpo a corpo.</p>",
+   "se": "The noble"
+  },
+  {
+   "en": "Parry",
+   "pt": "Aparar",
+   "desc": "<p>O capitão soma 2 à CA contra um ataque corpo a corpo que o acertaria. Para isso, precisa ver o atacante e estar empunhando uma arma corpo a corpo.</p>",
+   "se": "The captain"
+  },
+  {
+   "en": "Heart Sight",
+   "pt": "Visão do Coração",
+   "desc": "<p>O pixie toca uma criatura e fica sabendo, por magia, o estado emocional dela naquele momento.</p><p>Se o alvo falhar em um teste de resistência [[/save]], o pixie descobre também a tendência dele. Celestiais, ínferos e mortos-vivos falham automaticamente.</p>",
+   "se": null
+  },
+  {
+   "en": "Invisibility",
+   "pt": "Invisibilidade",
+   "desc": "<p>O pixie fica magicamente invisível até atacar ou conjurar uma magia, ou até a concentração acabar (como se estivesse se concentrando em uma magia). Todo equipamento que ele veste ou carrega fica invisível com ele.</p>",
+   "se": "The sprite"
+  },
+  {
+   "en": "Keen Hearing and Sight",
+   "pt": "Audição e Visão Aguçadas",
+   "desc": "<p>O batedor tem vantagem em testes de Sabedoria (Percepção) que dependam da audição ou da visão.</p>",
+   "se": null
+  },
+  {
+   "en": "Keen Hearing and Smell",
+   "pt": "Audição e Faro Aguçados",
+   "desc": "<p>O cão tem vantagem em testes de Sabedoria (Percepção) que dependam da audição ou do faro.</p>",
+   "se": "The dog"
+  },
+  {
+   "en": "Keen Hearing and Smell",
+   "pt": "Audição e Faro Aguçados",
+   "desc": "<p>A raposa tem<strong> vantagem </strong>em testes de Sabedoria (Percepção) que dependam da audição ou do faro.</p>",
+   "se": "The jackal"
+  },
+  {
+   "en": "Keen Senses",
+   "pt": "Sentidos Aguçados",
+   "desc": "<p>O pseudodragão tem vantagem em testes de Sabedoria (Percepção) que dependam da visão, da audição ou do faro.</p>",
+   "se": null
+  },
+  {
+   "en": "Keen Smell",
+   "pt": "Faro Aguçado",
+   "desc": "<p>O filhote tem<strong> vantagem </strong>em testes de Sabedoria (Percepção) que dependam do faro.</p>",
+   "se": null
+  },
+  {
+   "en": "Limited Telepathy",
+   "pt": "Telepatia Limitada",
+   "desc": "<p>O pseudodragão consegue comunicar por magia ideias simples, emoções e imagens, por telepatia, a qualquer criatura a até 100 pés que entenda um idioma.</p>",
+   "se": null
+  },
+  {
+   "en": "Mimicry",
+   "pt": "Imitação",
+   "desc": "<p>O corvo imita sons simples que já ouviu, como uma pessoa sussurrando, um bebê chorando ou um bicho chiando. Quem ouve percebe que é imitação se passar em um teste de Sabedoria (Intuição).</p>",
+   "se": null
+  },
+  {
+   "en": "Pack Tactics",
+   "pt": "Tática de Matilha",
+   "desc": "<p>A raposa tem<strong> vantagem </strong>na jogada de ataque contra uma criatura se pelo menos um aliado dela estiver a até <strong>5 pés</strong> da criatura e não estiver incapacitado.</p>",
+   "se": "jackal"
+  },
+  {
+   "en": "Pack Tactics",
+   "pt": "Tática de Matilha",
+   "desc": "<p>O capanga tem vantagem na jogada de ataque contra uma criatura se pelo menos um aliado dele estiver a até 5 pés da criatura e não estiver incapacitado.</p>",
+   "se": "thug"
+  },
+  {
+   "en": "Multiattack",
+   "pt": "Ataques Múltiplos",
+   "desc": "<p>O capanga faz dois ataques corpo a corpo.</p>",
+   "se": "The thug"
+  },
+  {
+   "en": "Pounce",
+   "pt": "Bote",
+   "desc": "<p>Se o filhote se mover pelo menos 20 pés em linha reta na direção de uma criatura e acertá-la com um ataque de garra no mesmo turno, o alvo deve passar em um teste de resistência [[/save]] ou ser derrubado (&amp;Reference[prone]).</p><p>Se o alvo estiver caído, o filhote pode fazer um ataque de mordida contra ele como ação bônus.</p>",
+   "se": null
+  },
+  {
+   "en": "Standing Leap",
+   "pt": "Salto Parado",
+   "desc": "<p>O salto em distância do sapo é de até <strong>10 pés</strong> e o salto em altura, de até <strong>5 pés</strong>, com ou sem corrida.</p>",
+   "se": null
+  },
+  {
+   "en": "Teleport",
+   "pt": "Teletransporte",
+   "desc": "<p>O cão se teletransporta por magia, com todo o equipamento que veste ou carrega, até 40 pés, para um espaço desocupado que consiga ver. Antes ou depois do teletransporte, pode fazer um ataque de mordida.</p>",
+   "se": "The dog"
+  },
+  {
+   "en": "Palavra dos adranachs",
+   "pt": "Palavra do Penhor",
+   "desc": "<p>Com uma palavra (ação bônus) e a máscara de mitral tirada do baú etéreo, chama o Penhor, o seu adranach: ele chega da Câmara do Círculo no fim da rodada seguinte. Se for encurralado, o Aelis sai pelo círculo clandestino da Câmara do Círculo.</p>",
+   "se": null
+  },
+  {
+   "en": "Spellcasting",
+   "pt": "Conjuração",
+   "desc": "<p>O mago é um conjurador de 9º nível. A habilidade de conjuração dele é Inteligência (CD de resistência de magia 14, +6 para acertar com ataques de magia). Ele tem preparadas as seguintes magias de mago:</p><p>Truques (à vontade): [[/item .EOmsUcFQJTfG2oio]]{raio de fogo}, [[/item .Bnn9Nzajixvow9xi]]{luz}, [[/item .Utk1OQRwYkMkFRD3]]{mãos mágicas}, [[/item .udsLtG0BugXHR2JQ]]{prestidigitação}</p><p>1º nível (4 espaços): [[/item .ghXTfe7sgCbgf1Q8]]{detectar magia}, [[/item .CKZTpZlxj7hjjo2H]]{armadura arcana}, [[/item .41JIhpDyM9Anm7cs]]{mísseis mágicos}, [[/item .z1mx84ONwkXKUZd7]]{escudo arcano}</p><p>2º nível (3 espaços): [[/item .wqfAVANuQonNBgnL]]{passo nebuloso}, [[/item .zMAWdyc8UVb37BK4]]{sugestão}</p><p>3º nível (3 espaços): [[/item .Ek45cBpVXvJdv1Qy]]{contramágica}, [[/item .ztgcdrWPshKRpFd0]]{bola de fogo}, [[/item .yfbK8gZqESlaoY5t]]{voo}</p><p>4º nível (3 espaços): [[/item .tEpDmYZNGc9f5OhJ]]{invisibilidade maior}, [[/item .WN2LWEljYU6QqnRH]]{tempestade de gelo}</p><p>5º nível (1 espaço): [[/item .RpKjTlYASrfqUPVA]]{cone de frio}</p>",
+   "se": "9th-level"
+  },
+  {
+   "en": "Spellcasting",
+   "pt": "Conjuração",
+   "desc": "<p>O arquimago é um conjurador de 18º nível. A habilidade de conjuração dele é Inteligência (CD de resistência de magia 17, +9 para acertar com ataques de magia). Ele conjura [[/item .A3q2gTNqG6fvNGrv]]{disfarçar-se} e [[/item .1N8dDMMgZ1h1YJ3B]]{invisibilidade} à vontade e tem preparadas as seguintes magias de mago:</p><p>Truques (à vontade): [[/item .EOmsUcFQJTfG2oio]]{raio de fogo}, [[/item .Bnn9Nzajixvow9xi]]{luz}, [[/item .Utk1OQRwYkMkFRD3]]{mãos mágicas}, [[/item .udsLtG0BugXHR2JQ]]{prestidigitação}, [[/item .XvbiNhNqXXIFisIy]]{toque chocante}</p><p>1º nível (4 espaços): [[/item .ghXTfe7sgCbgf1Q8]]{detectar magia}, [[/item .3OZnNhunvRtPOQmH]]{identificação}, [[/item .CKZTpZlxj7hjjo2H]]{armadura arcana}*, [[/item .41JIhpDyM9Anm7cs]]{mísseis mágicos}</p><p>2º nível (3 espaços): [[/item .ppWAAEul0QHtm4er]]{detectar pensamentos}, [[/item .X4c8xCkmF8U9HUMz]]{reflexos}, [[/item .wqfAVANuQonNBgnL]]{passo nebuloso}</p><p>3º nível (3 espaços): [[/item .Ek45cBpVXvJdv1Qy]]{contramágica}, [[/item .yfbK8gZqESlaoY5t]]{voo}, [[/item .IyikgTEOTv701jgQ]]{relâmpago}</p><p>4º nível (3 espaços): [[/item .pxpb2eOB6bv4phAf]]{banimento}, [[/item .avD5XUtkBPQQR97c]]{escudo de fogo}, [[/item .ReMbjfeOKoSj3O79]]{pele de pedra}*</p><p>5º nível (3 espaços): [[/item .RpKjTlYASrfqUPVA]]{cone de frio}, [[/item .fVbCxFRaORalHB20]]{vidência}, [[/item .o9ZCvuD2B1OTcubb]]{muralha de energia}</p><p>6º nível (1 espaço): [[/item .WmQpxfjZwF3MGUby]]{globo de invulnerabilidade}</p><p>7º nível (1 espaço): [[/item .L4J89JXqbKs6puEV]]{teletransporte}</p><p>8º nível (1 espaço): [[/item .bllEWfm9xfEKynhv]]{limpar a mente}*</p><p>9º nível (1 espaço): [[/item .JYuRBwxpoFhXduvD]]{parar o tempo}*</p><p>* O arquimago conjura estas magias em si mesmo antes do combate.</p>",
+   "se": "18th-level"
+  },
+  {
+   "en": "Banishment",
+   "pt": "Banimento",
+   "desc": "<p>Você tenta mandar para outro plano de existência uma criatura que consiga ver dentro do alcance. O alvo deve passar em um teste de resistência de Carisma ou ser banido.</p><p>Se o alvo for nativo do plano em que você está, você o bane para um semiplano inofensivo. Enquanto estiver lá, ele fica incapacitado. Ele permanece lá até a magia acabar, quando reaparece no espaço de onde saiu ou, se esse espaço estiver ocupado, no espaço desocupado mais próximo.</p><p>Se o alvo for nativo de outro plano, ele é banido com um estalo fraco e volta ao seu plano natal. Se a magia acabar antes de passar 1 minuto, ele reaparece no espaço de onde saiu ou no espaço desocupado mais próximo. Caso contrário, não volta.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 5º nível ou superior, pode escolher uma criatura a mais para cada nível do espaço acima do 4º.</p>",
+   "se": null
+  },
+  {
+   "en": "Charm Person",
+   "pt": "Enfeitiçar Pessoa",
+   "desc": "<p>Você tenta enfeitiçar um humanoide que consiga ver dentro do alcance. Ele faz um teste de resistência de Sabedoria, com vantagem se você ou os seus companheiros estiverem lutando contra ele. Se falhar, fica &amp;Reference[charmed] por você até a magia acabar ou até você ou os seus companheiros fazerem algo nocivo a ele. A criatura enfeitiçada vê você como um conhecido amigável. Quando a magia acaba, ela sabe que foi enfeitiçada por você.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 2º nível ou superior, pode escolher uma criatura a mais para cada nível do espaço acima do 1º. As criaturas devem estar a até 30 pés umas das outras quando você as escolhe.</p>",
+   "se": null
+  },
+  {
+   "en": "Cone of Cold",
+   "pt": "Cone de Frio",
+   "desc": "<p>Uma rajada de ar gelado irrompe das suas mãos. Cada criatura em um cone de 60 pés deve fazer um teste de resistência de Constituição: sofre 8d8 de dano de frio se falhar, ou metade se passar.</p><p>A criatura morta por esta magia vira uma estátua congelada até descongelar.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 6º nível ou superior, o dano aumenta em 1d8 para cada nível do espaço acima do 5º.</p>",
+   "se": null
+  },
+  {
+   "en": "Confusion",
+   "pt": "Confusão",
+   "desc": "<p>Esta magia ataca e retorce a mente das criaturas, gerando delírios e provocando ações descontroladas. Cada criatura em uma esfera de 10 pés de raio, centrada em um ponto que você escolhe dentro do alcance, deve passar em um teste de resistência de Sabedoria quando você conjura a magia ou ser afetada por ela.</p> <p>O alvo afetado não pode usar reações e deve rolar na tabela @UUID[Compendium.dnd5e.tables.RollTable.LHEts1oDaDwcehuj]{Confusão} no início de cada um dos seus turnos para definir o que faz naquele turno.</p> <p><em><strong>Em níveis superiores.</strong></em> Quando você conjura esta magia com um espaço de 5º nível ou superior, o raio da esfera aumenta em 5 pés para cada nível do espaço acima do 4º.</p>",
+   "se": null
+  },
+  {
+   "en": "Counterspell",
+   "pt": "Contramágica",
+   "desc": "<p>Você tenta interromper uma criatura no ato de conjurar uma magia. Se ela estiver conjurando uma magia de 3º nível ou inferior, a magia falha e não tem efeito. Se for de 4º nível ou superior, faça um teste de habilidade com a sua habilidade de conjuração. A CD é 10 + o nível da magia. Se passar, a magia da criatura falha e não tem efeito.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 4º nível ou superior, a magia interrompida não tem efeito se o nível dela for menor ou igual ao do espaço que você usou.</p>",
+   "se": null
+  },
+  {
+   "en": "Detect Magic",
+   "pt": "Detectar Magia",
+   "desc": "<p>Enquanto durar, você sente a presença de magia a até 30 pés. Se sentir magia assim, pode usar a sua ação para ver uma aura tênue em volta de qualquer criatura ou objeto visível na área que carregue magia, e descobre a escola da magia, se houver.</p><p>A magia atravessa a maioria das barreiras, mas é bloqueada por 1 pé de pedra, 1 polegada de metal comum, uma folha fina de chumbo ou 3 pés de madeira ou terra.</p>",
+   "se": null
+  },
+  {
+   "en": "Detect Thoughts",
+   "pt": "Detectar Pensamentos",
+   "desc": "<p>Enquanto durar, você lê os pensamentos de certas criaturas. Quando conjura a magia, e como ação em cada turno até ela acabar, você pode concentrar a mente em uma criatura que consiga ver a até 30 pés. Se a criatura tiver Inteligência 3 ou menos, ou não falar idioma algum, não é afetada.</p><p>De início você capta os pensamentos superficiais da criatura: o que mais ocupa a mente dela naquele momento. Com uma ação, pode passar a atenção para os pensamentos de outra criatura ou tentar sondar mais fundo a mesma mente. Se sondar mais fundo, o alvo faz um teste de resistência de Sabedoria. Se falhar, você entende o raciocínio dele (se houver), o estado emocional e alguma coisa que pesa na mente dele (algo que o preocupa, que ele ama ou odeia). Se passar, a magia acaba. Nos dois casos o alvo sabe que você está sondando a mente dele e, a menos que você passe a atenção para outra criatura, ele pode usar a ação no turno dele para fazer um teste de Inteligência contra o seu teste de Inteligência; se vencer, a magia acaba.</p><p>Perguntas feitas em voz alta ao alvo conduzem naturalmente o curso dos pensamentos dele, o que torna esta magia muito eficaz em um interrogatório.</p><p>Você também pode usar a magia para detectar criaturas pensantes que não consegue ver. Ao conjurar, ou como ação durante a duração, pode procurar pensamentos a até 30 pés. A magia atravessa barreiras, mas 2 pés de rocha, 2 polegadas de qualquer metal que não seja chumbo, ou uma folha fina de chumbo a bloqueiam. Você não detecta criatura com Inteligência 3 ou menos nem que não fale idioma algum.</p><p>Depois de detectar uma criatura assim, você pode ler os pensamentos dela pelo resto da duração, como descrito acima, mesmo sem vê-la, desde que ela continue dentro do alcance.</p>",
+   "se": null
+  },
+  {
+   "en": "Disguise Self",
+   "pt": "Disfarçar-se",
+   "desc": "<p>Você faz a si mesmo (roupas, armadura, armas e outros pertences incluídos) parecer diferente até a magia acabar ou até usar a sua ação para dispensá-la. Pode parecer 1 pé mais baixo ou mais alto, e magro, gordo ou no meio-termo. Não pode mudar o tipo de corpo: a forma escolhida precisa ter a mesma disposição básica de membros. Fora isso, a ilusão é como você quiser.</p><p>As mudanças não resistem a uma inspeção física. Se você usa a magia para pôr um chapéu, por exemplo, os objetos atravessam o chapéu, e quem o tocar não sente nada, ou sente a sua cabeça e o seu cabelo. Se você a usa para parecer mais magro, a mão de quem tentar tocá-lo esbarra em você quando parecia ainda estar no ar.</p><p>Para perceber o disfarce, a criatura pode usar a ação para examinar a sua aparência e deve passar em um teste de Inteligência (Investigação) contra a CD das suas magias.</p>",
+   "se": null
+  },
+  {
+   "en": "Dispel Magic",
+   "pt": "Dissipar Magia",
+   "desc": "<p>Escolha uma criatura, um objeto ou um efeito mágico dentro do alcance. Toda magia de 3º nível ou inferior no alvo acaba. Para cada magia de 4º nível ou superior no alvo, faça um teste de habilidade com a sua habilidade de conjuração. A CD é 10 + o nível da magia. Se passar, a magia acaba.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 4º nível ou superior, encerra automaticamente os efeitos de uma magia no alvo se o nível dela for igual ou menor que o do espaço usado.</p>",
+   "se": null
+  },
+  {
+   "en": "Fire Bolt",
+   "pt": "Raio de Fogo",
+   "desc": "<p>Você arremessa uma centelha de fogo em uma criatura ou objeto dentro do alcance. Faça um ataque de magia à distância contra o alvo. Se acertar, ele sofre 1d10 de dano de fogo. Um objeto inflamável atingido pega fogo se não estiver sendo vestido ou carregado.</p><p>O dano da magia aumenta em 1d10 quando você chega ao 5º nível (2d10), ao 11º (3d10) e ao 17º (4d10).</p>",
+   "se": null
+  },
+  {
+   "en": "Fire Shield",
+   "pt": "Escudo de Fogo",
+   "desc": "<p>Chamas finas e esgarçadas envolvem o seu corpo enquanto a magia durar, emitindo luz plena em um raio de 10 pés e penumbra por mais 10 pés. Você pode encerrar a magia antes usando uma ação.</p> <p>As chamas dão a você um escudo quente ou um escudo frio, à sua escolha. O escudo quente dá resistência a dano de frio, e o escudo frio, resistência a dano de fogo.</p> <p>Além disso, sempre que uma criatura a até 5 pés acertar você com um ataque corpo a corpo, o escudo irrompe em chamas. O atacante sofre 2d8 de dano de fogo do escudo quente, ou 2d8 de dano de frio do escudo frio.</p>",
+   "se": null
+  },
+  {
+   "en": "Fireball",
+   "pt": "Bola de Fogo",
+   "desc": "<p>Um risco brilhante sai do seu dedo apontado até um ponto que você escolhe dentro do alcance e ali desabrocha, com um rugido baixo, em uma explosão de chamas. Cada criatura em uma esfera de 20 pés de raio centrada nesse ponto deve fazer um teste de resistência de Destreza: sofre 8d6 de dano de fogo se falhar, ou metade se passar.</p><p>O fogo contorna cantos. Ele incendeia objetos inflamáveis na área que não estejam sendo vestidos ou carregados.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 4º nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 3º.</p>",
+   "se": null
+  },
+  {
+   "en": "Fly",
+   "pt": "Voo",
+   "desc": "<p>Você toca uma criatura voluntária. O alvo ganha deslocamento de voo de 60 pés enquanto a magia durar. Quando ela acaba, o alvo cai se ainda estiver no ar, a menos que consiga deter a queda.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 4º nível ou superior, pode escolher uma criatura a mais para cada nível do espaço acima do 3º.</p>",
+   "se": null
+  },
+  {
+   "en": "Globe of Invulnerability",
+   "pt": "Globo de Invulnerabilidade",
+   "desc": "<p>Uma barreira imóvel, de brilho tênue, surge em um raio de 10 pés à sua volta e permanece enquanto a magia durar.</p><p>Nenhuma magia de 5º nível ou inferior conjurada de fora da barreira afeta criaturas ou objetos dentro dela, mesmo que seja conjurada com um espaço de nível mais alto. Uma magia assim pode ter como alvo criaturas e objetos dentro da barreira, mas não tem efeito sobre eles. Do mesmo modo, a área dentro da barreira fica excluída das áreas afetadas por essas magias.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 7º nível ou superior, a barreira bloqueia magias de um nível acima para cada nível do espaço acima do 6º.</p>",
+   "se": null
+  },
+  {
+   "en": "Greater Invisibility",
+   "pt": "Invisibilidade Maior",
+   "desc": "<p>Você ou uma criatura que você toca fica invisível até a magia acabar. Tudo o que o alvo veste ou carrega fica invisível enquanto estiver com ele.</p>",
+   "se": null
+  },
+  {
+   "en": "Hold Person",
+   "pt": "Imobilizar Pessoa",
+   "desc": "<p>Escolha um humanoide que você consiga ver dentro do alcance. O alvo deve passar em um teste de resistência de Sabedoria ou ficar &amp;Reference[paralyzed] enquanto a magia durar. No fim de cada um dos seus turnos, ele pode repetir o teste. Se passar, a magia acaba para ele.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 3º nível ou superior, pode escolher um humanoide a mais para cada nível do espaço acima do 2º. Os humanoides devem estar a até 30 pés uns dos outros quando você os escolhe.</p>",
+   "se": null
+  },
+  {
+   "en": "Ice Storm",
+   "pt": "Tempestade de Gelo",
+   "desc": "<p>Uma saraivada de gelo duro como pedra desaba em um cilindro de 20 pés de raio e 40 pés de altura, centrado em um ponto dentro do alcance. Cada criatura no cilindro deve fazer um teste de resistência de Destreza: sofre 2d8 de dano de concussão e 4d6 de dano de frio se falhar, ou metade se passar.</p><p>As pedras de granizo tornam a área da tempestade terreno difícil até o fim do seu próximo turno.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 5º nível ou superior, o dano de concussão aumenta em 1d8 para cada nível do espaço acima do 4º.</p>",
+   "se": null
+  },
+  {
+   "en": "Identify",
+   "pt": "Identificação",
+   "desc": "<p>Você escolhe um objeto, que precisa tocar durante toda a conjuração. Se for um item mágico ou outro objeto imbuído de magia, você descobre as propriedades dele e como usá-las, se exige sintonização e quantas cargas tem, se tiver. Descobre se há magias afetando o item e quais são. Se o item foi criado por uma magia, descobre qual.</p><p>Se em vez disso você tocar uma criatura durante toda a conjuração, descobre que magias a estão afetando, se houver.</p>",
+   "se": null
+  },
+  {
+   "en": "Invisibility",
+   "pt": "Invisibilidade",
+   "desc": "<p>A criatura que você toca fica invisível até a magia acabar. Tudo o que o alvo veste ou carrega fica invisível enquanto estiver com ele. A magia acaba para o alvo que atacar ou conjurar uma magia.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 3º nível ou superior, pode escolher uma criatura a mais para cada nível do espaço acima do 2º.</p>",
+   "se": "A creature you touch"
+  },
+  {
+   "en": "Light",
+   "pt": "Luz",
+   "desc": "<p>Você toca um objeto que não tenha mais de 10 pés em nenhuma dimensão. Até a magia acabar, o objeto emite luz plena em um raio de 20 pés e penumbra por mais 20 pés. A luz pode ter a cor que você quiser. Cobrir o objeto inteiro com algo opaco bloqueia a luz. A magia acaba se você a conjurar de novo ou a dispensar com uma ação.</p><p>Se o alvo for um objeto empunhado ou vestido por uma criatura hostil, ela deve passar em um teste de resistência de Destreza para evitar a magia.</p>",
+   "se": null
+  },
+  {
+   "en": "Lightning Bolt",
+   "pt": "Relâmpago",
+   "desc": "<p>Um raio que forma uma linha de 100 pés de comprimento e 5 pés de largura dispara de você na direção que escolher. Cada criatura na linha deve fazer um teste de resistência de Destreza: sofre 8d6 de dano elétrico se falhar, ou metade se passar.</p><p>O raio incendeia objetos inflamáveis na área que não estejam sendo vestidos ou carregados.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 4º nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 3º.</p>",
+   "se": null
+  },
+  {
+   "en": "Mage Armor",
+   "pt": "Armadura Arcana",
+   "desc": "<p>Você toca uma criatura voluntária que não esteja de armadura, e uma força mágica protetora a envolve até a magia acabar. A CA base do alvo passa a ser 13 + o modificador de Destreza dele. A magia acaba se o alvo vestir armadura ou se você a dispensar com uma ação.</p>",
+   "se": null
+  },
+  {
+   "en": "Mage Hand",
+   "pt": "Mãos Mágicas",
+   "desc": "<p>Uma mão espectral flutuante aparece em um ponto que você escolhe dentro do alcance. Ela dura enquanto a magia durar ou até você dispensá-la com uma ação. Some se ficar a mais de 30 pés de você ou se você conjurar a magia de novo.</p><p>Você pode usar a sua ação para controlar a mão: manipular um objeto, abrir uma porta ou um recipiente destrancado, guardar ou pegar um item em um recipiente aberto, ou despejar o conteúdo de um frasco. Pode movê-la até 30 pés cada vez que a usa.</p><p>A mão não ataca, não ativa itens mágicos e não carrega mais de 10 libras.</p>",
+   "se": null
+  },
+  {
+   "en": "Magic Missile",
+   "pt": "Mísseis Mágicos",
+   "desc": "<p>Você cria três dardos brilhantes de força mágica. Cada dardo acerta uma criatura à sua escolha que você consiga ver dentro do alcance e causa 1d4 + 1 de dano de energia. Os dardos atingem todos ao mesmo tempo, e você pode mandá-los em uma criatura só ou em várias.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 2º nível ou superior, ela cria um dardo a mais para cada nível do espaço acima do 1º.</p>",
+   "se": null
+  },
+  {
+   "en": "Mind Blank",
+   "pt": "Limpar a Mente",
+   "desc": "<p>Até a magia acabar, uma criatura voluntária que você toca fica imune a dano psíquico, a qualquer efeito que sinta as emoções dela ou leia os pensamentos dela, a magias de adivinhação e à condição enfeitiçado. A magia frustra até Desejo e magias ou efeitos de poder parecido usados para afetar a mente do alvo ou obter informação sobre ele.</p>",
+   "se": null
+  },
+  {
+   "en": "Minor Illusion",
+   "pt": "Ilusão Menor",
+   "desc": "<p>Você cria um som ou a imagem de um objeto dentro do alcance, que dura enquanto a magia durar. A ilusão também acaba se você a dispensar com uma ação ou conjurar a magia de novo.</p><p>Se criar um som, o volume pode ir de um sussurro a um grito. Pode ser a sua voz, a voz de outra pessoa, o rugido de um leão, tambores ou qualquer outro som. O som continua sem parar pela duração, ou você pode fazer sons separados em momentos diferentes antes de a magia acabar.</p><p>Se criar a imagem de um objeto (uma cadeira, pegadas de lama, um baú pequeno), ela não pode ser maior que um cubo de 5 pés. A imagem não produz som, luz, cheiro nem outro efeito sensorial. A interação física revela a ilusão, porque as coisas a atravessam.</p><p>A criatura que usar a ação para examinar o som ou a imagem percebe que é ilusão se passar em um teste de Inteligência (Investigação) contra a CD das suas magias. Para quem a percebe, a ilusão fica tênue.</p>",
+   "se": null
+  },
+  {
+   "en": "Mirror Image",
+   "pt": "Reflexos",
+   "desc": "<p>Três duplicatas ilusórias de você aparecem no seu espaço. Até a magia acabar, elas se movem com você e imitam as suas ações, trocando de posição de modo que é impossível saber qual é a verdadeira. Você pode usar a sua ação para dispensá-las.</p> <p>Cada vez que uma criatura escolher você como alvo de um ataque durante a magia, role [[/r 1d20 # Teste de Reflexos]] para ver se o ataque vai em uma das duplicatas.</p> <p>Com três duplicatas, é preciso tirar 6 ou mais para desviar o ataque para uma delas. Com duas, 8 ou mais. Com uma, 11 ou mais.</p> <p>A CA de uma duplicata é 10 + o seu modificador de Destreza. Se um ataque a acertar, ela é destruída. Só um ataque que a acerte a destrói; ela ignora qualquer outro dano ou efeito. A magia acaba quando as três forem destruídas.</p> <p>A magia não afeta a criatura que não enxerga, que depende de outros sentidos, como percepção às cegas, ou que percebe ilusões como falsas, como com visão verdadeira.</p>",
+   "se": null
+  },
+  {
+   "en": "Misty Step",
+   "pt": "Passo Nebuloso",
+   "desc": "<p>Envolto por um instante em névoa prateada, você se teletransporta até 30 pés para um espaço desocupado que consiga ver.</p>",
+   "se": null
+  },
+  {
+   "en": "Prestidigitation",
+   "pt": "Prestidigitação",
+   "desc": "<p>Esta magia é um truque mágico menor que os conjuradores novatos usam para praticar. Você cria um dos seguintes efeitos dentro do alcance:</p> <ul> <li>Um efeito sensorial instantâneo e inofensivo, como uma chuva de faíscas, um sopro de vento, notas musicais fracas ou um cheiro estranho.</li> <li>Acende ou apaga instantaneamente uma vela, uma tocha ou uma fogueira pequena.</li> <li>Limpa ou suja instantaneamente um objeto de até 1 pé cúbico.</li> <li>Esfria, aquece ou dá sabor a até 1 pé cúbico de matéria não viva por 1 hora.</li> <li>Faz aparecer uma cor, uma marca pequena ou um símbolo em um objeto ou superfície por 1 hora.</li> <li>Cria uma bugiganga não mágica ou uma imagem ilusória que cabe na mão e dura até o fim do seu próximo turno.</li> </ul> <p>Se conjurar esta magia várias vezes, você pode manter até três efeitos não instantâneos ativos ao mesmo tempo, e pode dispensar um deles com uma ação.</p>",
+   "se": null
+  },
+  {
+   "en": "Scrying",
+   "pt": "Vidência",
+   "desc": "<p>Você vê e ouve uma criatura específica à sua escolha que esteja no mesmo plano de existência. O alvo faz um teste de resistência de Sabedoria, modificado por quanto você o conhece e pelo tipo de ligação física que tem com ele. Se o alvo souber que você está conjurando a magia, pode falhar de propósito, se quiser ser observado.</p> <table border=\"1\"> <tbody> <tr> <td><strong>Conhecimento</strong></td> <td><strong>Modificador do teste</strong></td> </tr> <tr> <td>De segunda mão (você ouviu falar do alvo)</td> <td>+5</td> </tr> <tr> <td>De primeira mão (você já encontrou o alvo)</td> <td>+0</td> </tr> <tr> <td>Familiar (você conhece bem o alvo)</td> <td>-5</td> </tr> </tbody> </table> <table border=\"1\"> <tbody> <tr> <td><strong>Ligação</strong></td> <td><strong>Modificador do teste</strong></td> </tr> <tr> <td>Retrato ou imagem</td> <td>-2</td> </tr> <tr> <td>Pertence ou peça de roupa</td> <td>-4</td> </tr> <tr> <td>Parte do corpo, mecha de cabelo, pedaço de unha ou algo assim</td> <td>-10</td> </tr> </tbody> </table> <p>Se o alvo passar, não é afetado, e você não pode usar esta magia contra ele de novo por 24 horas.</p><p>Se falhar, a magia cria um sensor invisível a até 10 pés do alvo. Você vê e ouve pelo sensor como se estivesse lá. O sensor acompanha o alvo, ficando a até 10 pés dele enquanto a magia durar. A criatura que enxerga objetos invisíveis vê o sensor como um orbe luminoso do tamanho do seu punho.</p><p>Em vez de uma criatura, você pode escolher como alvo um lugar que já viu. Nesse caso, o sensor aparece nesse lugar e não se move.</p>",
+   "se": null
+  },
+  {
+   "en": "Shield",
+   "pt": "Escudo Arcano",
+   "desc": "<p>Uma barreira invisível de força mágica aparece e protege você. Até o início do seu próximo turno, você tem +5 de bônus na CA, inclusive contra o ataque que provocou a magia, e não sofre dano de mísseis mágicos.</p>",
+   "se": "invisible barrier"
+  },
+  {
+   "en": "Shocking Grasp",
+   "pt": "Toque Chocante",
+   "desc": "<p>Um raio salta da sua mão para dar um choque na criatura que você tenta tocar. Faça um ataque de magia corpo a corpo contra o alvo. Você tem vantagem na jogada se o alvo estiver de armadura de metal. Se acertar, o alvo sofre 1d8 de dano elétrico e não pode usar reações até o início do próximo turno dele.</p><p>O dano da magia aumenta em 1d8 quando você chega ao 5º nível (2d8), ao 11º (3d8) e ao 17º (4d8).</p>",
+   "se": null
+  },
+  {
+   "en": "Silent Image",
+   "pt": "Imagem Silenciosa",
+   "desc": "<p>Você cria a imagem de um objeto, de uma criatura ou de outro fenômeno visível que não seja maior que um cubo de 15 pés. A imagem aparece em um ponto dentro do alcance e dura enquanto a magia durar. Ela é só visual: não vem com som, cheiro nem outro efeito sensorial.</p><p>Você pode usar a sua ação para mover a imagem para qualquer ponto dentro do alcance. Enquanto ela muda de lugar, você pode alterar a aparência para que o movimento pareça natural. Se criar a imagem de uma criatura e movê-la, por exemplo, pode fazê-la parecer estar andando.</p><p>A interação física revela a ilusão, porque as coisas a atravessam. A criatura que usar a ação para examinar a imagem percebe que é ilusão se passar em um teste de Inteligência (Investigação) contra a CD das suas magias. Quem a percebe enxerga através dela.</p>",
+   "se": null
+  },
+  {
+   "en": "Stoneskin",
+   "pt": "Pele de Pedra",
+   "desc": "<p>Esta magia deixa a carne de uma criatura voluntária que você toca dura como pedra. Até a magia acabar, o alvo tem resistência a dano não mágico de concussão, perfuração e corte.</p>",
+   "se": null
+  },
+  {
+   "en": "Suggestion",
+   "pt": "Sugestão",
+   "desc": "<p>Você sugere um curso de ação (limitado a uma ou duas frases) e influencia por magia uma criatura que consiga ver dentro do alcance e que consiga ouvir e entender você. Criaturas que não podem ser enfeitiçadas são imunes. A sugestão deve ser formulada de modo que a ação pareça razoável. Pedir à criatura que se esfaqueie, se jogue em uma lança, se queime ou faça outra coisa obviamente nociva encerra a magia.</p><p>O alvo faz um teste de resistência de Sabedoria. Se falhar, segue o curso de ação descrito o melhor que puder. A ação sugerida pode continuar por toda a duração. Se puder ser concluída em menos tempo, a magia acaba quando o alvo termina o que lhe foi pedido.</p><p>Você também pode definir condições que disparam uma atividade especial durante a duração. Pode sugerir, por exemplo, que uma cavaleira dê o cavalo de guerra ao primeiro mendigo que encontrar. Se a condição não se cumprir antes de a magia expirar, a atividade não é realizada.</p><p>Se você ou qualquer companheiro seu ferir o alvo, a magia acaba.</p>",
+   "se": null
+  },
+  {
+   "en": "Teleport",
+   "pt": "Teletransporte",
+   "desc": "<p>Esta magia transporta instantaneamente você e até oito criaturas voluntárias à sua escolha que consiga ver dentro do alcance, ou um único objeto que consiga ver dentro do alcance, para um destino que você escolhe. Se o alvo for um objeto, ele precisa caber inteiro em um cubo de 10 pés e não pode estar sendo segurado ou carregado por uma criatura que não queira.</p><p>O destino deve ser conhecido por você e ficar no mesmo plano de existência. A sua familiaridade com ele decide se você chega lá. O mestre rola d100 e consulta a tabela.</p> <table border=\"1\"> <tbody> <tr> <td><strong>Familiaridade</strong></td> <td><strong>Acidente</strong></td> <td><strong>Área parecida</strong></td> <td><strong>Fora do alvo</strong></td> <td><strong>No alvo</strong></td> </tr> <tr> <td>Círculo permanente</td> <td>-</td> <td>-</td> <td>-</td> <td>01-100</td> </tr> <tr> <td>Objeto associado</td> <td>-</td> <td>-</td> <td>-</td> <td>01-100</td> </tr> <tr> <td>Muito familiar</td> <td>01-05</td> <td>06-13</td> <td>14-24</td> <td>25-100</td> </tr> <tr> <td>Visto casualmente</td> <td>01-33</td> <td>34-43</td> <td>44-53</td> <td>54-100</td> </tr> <tr> <td>Visto uma vez</td> <td>01-43</td> <td>44-53</td> <td>54-73</td> <td>74-100</td> </tr> <tr> <td>Descrição</td> <td>01-43</td> <td>44-53</td> <td>54-73</td> <td>74-100</td> </tr> <tr> <td>Destino falso</td> <td>01-50</td> <td>51-100</td> <td>-</td> <td>-</td> </tr> </tbody> </table> <p><strong>Familiaridade</strong>. “Círculo permanente” é um círculo de teletransporte permanente cuja sequência de sigilos você conhece. “Objeto associado” quer dizer que você tem um objeto tirado do destino nos últimos seis meses, como um livro da biblioteca de um mago, a roupa de cama de uma suíte real ou um pedaço de mármore da tumba secreta de um lich.</p><p>“Muito familiar” é um lugar onde você esteve muitas vezes, que estudou com cuidado ou que consegue ver ao conjurar a magia. “Visto casualmente” é um lugar que você viu mais de uma vez, mas não conhece bem. “Visto uma vez” é um lugar que você viu uma vez, talvez por magia. “Descrição” é um lugar cuja localização e aparência você conhece pela descrição de outra pessoa, talvez por um mapa.</p><p>“Destino falso” é um lugar que não existe. Talvez você tenha tentado espiar o santuário de um inimigo e visto uma ilusão, ou esteja tentando ir a um lugar familiar que não existe mais.</p><p><strong>No alvo</strong>. Você e o seu grupo (ou o objeto) aparecem onde você queria.</p><p><strong>Fora do alvo</strong>. Você e o seu grupo (ou o objeto) aparecem a uma distância aleatória do destino, em uma direção aleatória. A distância é de 1d10 × 1d10 por cento do trajeto. Se você tentou viajar 120 milhas, caiu fora do alvo e tirou 5 e 3 nos dois d10, por exemplo, ficou 15 por cento fora, ou 18 milhas. O mestre decide a direção rolando um d8: 1 é norte, 2 nordeste, 3 leste e assim por diante. Se você ia para uma cidade costeira e foi parar 18 milhas mar adentro, pode estar em apuros.</p><p><strong>Área parecida</strong>. Você e o seu grupo (ou o objeto) vão parar em outra área, parecida com a de destino na aparência ou no tema. Se você ia para o seu laboratório, por exemplo, pode ir parar no laboratório de outro mago ou em uma loja de alquimia com muitas das mesmas ferramentas. Em geral você aparece no lugar parecido mais próximo, mas, como a magia não tem limite de alcance, pode ir parar em qualquer ponto do plano.</p><p><strong>Acidente</strong>. A magia imprevisível resulta em uma viagem difícil. Cada criatura teletransportada (ou o objeto) sofre 3d10 de dano de energia, e o mestre rola de novo na tabela para ver onde vocês vão parar (podem acontecer vários acidentes, cada um causando dano).</p>",
+   "se": "This spell instantly"
+  },
+  {
+   "en": "Time Stop",
+   "pt": "Parar o Tempo",
+   "desc": "<p>Você para por um instante o fluxo do tempo para todos, menos para si mesmo. O tempo não passa para as outras criaturas enquanto você joga 1d4 + 1 turnos seguidos, nos quais pode usar ações e se mover normalmente.</p><p>A magia acaba se uma das ações que você usar nesse período, ou qualquer efeito que criar nele, afetar uma criatura que não seja você ou um objeto vestido ou carregado por outra pessoa. Também acaba se você for para um lugar a mais de 1.000 pés de onde a conjurou.</p>",
+   "se": null
+  },
+  {
+   "en": "Wall of Force",
+   "pt": "Muralha de Energia",
+   "desc": "<p>Uma muralha invisível de força surge em um ponto que você escolhe dentro do alcance. Ela aparece na orientação que você quiser: como barreira horizontal, vertical ou inclinada. Pode flutuar livre ou se apoiar em uma superfície sólida. Você pode dar a ela a forma de um domo hemisférico ou de uma esfera de até 10 pés de raio, ou de uma superfície plana feita de dez painéis de 10 por 10 pés. Cada painel deve encostar em outro. Em qualquer forma, a muralha tem 1/4 de polegada de espessura e dura enquanto a magia durar. Se ela cortar o espaço de uma criatura ao aparecer, a criatura é empurrada para um dos lados (você escolhe qual).</p><p>Nada atravessa fisicamente a muralha. Ela é imune a todo dano e não pode ser desfeita por Dissipar Magia. Uma magia Desintegrar, porém, a destrói na hora. A muralha se estende também ao Plano Etéreo e bloqueia a viagem etérea através dela.</p>",
+   "se": null
+  },
+  {
+   "en": "Web",
+   "pt": "Teia",
+   "desc": "<p>Você conjura uma massa de teia grossa e pegajosa em um ponto à sua escolha dentro do alcance. As teias enchem um cubo de 20 pés a partir desse ponto enquanto a magia durar. Elas são terreno difícil e deixam a área levemente obscurecida.</p> <p>Se as teias não estiverem presas entre duas massas sólidas (como paredes ou árvores) nem estendidas sobre um piso, uma parede ou um teto, a teia desaba sobre si mesma e a magia acaba no início do seu próximo turno. Teias estendidas sobre uma superfície plana têm 5 pés de profundidade.</p> <p>Cada criatura que começar o turno nas teias, ou entrar nelas durante o turno, deve fazer um teste de resistência de Destreza. Se falhar, fica impedida enquanto continuar nas teias ou até se soltar.</p> <p>A criatura impedida pelas teias pode usar a ação para fazer um teste de Força contra a CD das suas magias. Se passar, deixa de estar impedida.</p> <p>As teias são inflamáveis. Qualquer cubo de 5 pés de teia exposto ao fogo queima em 1 rodada e causa 2d4 de dano de fogo a toda criatura que começar o turno no fogo.</p>",
+   "se": null
+  },
+  {
+   "en": "Spellcasting",
+   "pt": "Conjuração",
+   "desc": "<p>A sacerdotisa é uma conjuradora de 5º nível. A habilidade de conjuração dela é Sabedoria (CD de resistência de magia 13, +5 para acertar com ataques de magia). Ela tem preparadas as seguintes magias de clérigo:</p><p>Truques (à vontade): [[/item .Bnn9Nzajixvow9xi]]{luz}, [[/item .n9pJzTDsAwQxJVRl]]{chama sagrada}, [[/item .MUO1uYN7JR1hm4dR]]{taumaturgia}</p><p>1º nível (4 espaços): [[/item .uUWb1wZgtMou0TVP]]{curar ferimentos}, [[/item .7buEm5KhI5lP8m1z]]{raio guiador}, [[/item .gvdA9nPuWLck4tBl]]{santuário}</p><p>2º nível (3 espaços): [[/item .F0GsG0SJzsIOacwV]]{restauração menor}, [[/item .JbxsYXxSOTZbf9I0]]{arma espiritual}</p><p>3º nível (2 espaços): [[/item .15Fa6q1nH27XfbR8]]{dissipar magia}, [[/item .uCud2s4TjMfjiXUb]]{espíritos guardiões}</p>",
+   "se": "5th-level"
+  },
+  {
+   "en": "Divine Eminence",
+   "pt": "Eminência Divina",
+   "desc": "<p>Com uma ação bônus, a sacerdotisa pode gastar um espaço de magia para que os ataques corpo a corpo com arma dela causem, por magia, [[/damage]] de dano extra ao alvo em um acerto.</p><p>O benefício dura até o fim do turno. Se ela gastar um espaço de 2º nível ou superior, o dano extra aumenta em 1d6 para cada nível acima do 1º.</p>",
+   "se": null
+  },
+  {
+   "en": "Sacred Flame",
+   "pt": "Chama Sagrada",
+   "desc": "<p>Um brilho como de chama desce sobre uma criatura que você consiga ver dentro do alcance. O alvo deve passar em um teste de resistência de Destreza ou sofrer 1d8 de dano radiante. Ele não recebe benefício de cobertura neste teste.</p><p>O dano da magia aumenta em 1d8 quando você chega ao 5º nível (2d8), ao 11º (3d8) e ao 17º (4d8).</p>",
+   "se": null
+  },
+  {
+   "en": "Thaumaturgy",
+   "pt": "Taumaturgia",
+   "desc": "<p>Você cria um dos seguintes efeitos mágicos dentro do alcance:</p> <ul> <li>A sua voz ressoa até três vezes mais alta que o normal por 1 minuto.</li> <li>Você faz chamas tremularem, clarearem, escurecerem ou mudarem de cor por 1 minuto.</li> <li>Você provoca tremores inofensivos no chão por 1 minuto.</li> <li>Você cria um som que sai de um ponto à sua escolha dentro do alcance.</li> <li>Você faz uma porta ou janela destrancada abrir de repente ou bater.</li> <li>Você altera a aparência dos seus olhos por 1 minuto.</li> </ul> <p>Se conjurar esta magia várias vezes, você pode manter até três efeitos de 1 minuto ativos ao mesmo tempo, e pode dispensar um deles com uma ação.</p>",
+   "se": null
+  },
+  {
+   "en": "Guiding Bolt",
+   "pt": "Raio Guiador",
+   "desc": "<p>Um clarão de luz dispara na direção de uma criatura à sua escolha dentro do alcance. Faça um ataque de magia à distância contra o alvo. Se acertar, ele sofre 4d6 de dano radiante, e a próxima jogada de ataque feita contra ele antes do fim do seu próximo turno tem vantagem, graças à luz mística que fica cintilando no alvo até lá.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 2º nível ou superior, o dano aumenta em 1d6 para cada nível do espaço acima do 1º.</p>",
+   "se": null
+  },
+  {
+   "en": "Sanctuary",
+   "pt": "Santuário",
+   "desc": "<p>Você protege contra ataques uma criatura dentro do alcance. Até a magia acabar, toda criatura que escolher a protegida como alvo de um ataque ou de uma magia nociva deve antes fazer um teste de resistência de Sabedoria. Se falhar, precisa escolher outro alvo ou perde o ataque ou a magia. Esta magia não protege contra efeitos de área, como a explosão de uma Bola de Fogo.</p><p>Se a criatura protegida fizer um ataque ou conjurar uma magia que afete um inimigo, esta magia acaba.</p>",
+   "se": null
+  },
+  {
+   "en": "Lesser Restoration",
+   "pt": "Restauração Menor",
+   "desc": "<p>Você toca uma criatura e pode encerrar uma doença ou uma condição que a aflija. A condição pode ser cego, surdo, paralisado ou envenenado.</p>",
+   "se": null
+  },
+  {
+   "en": "Spiritual Weapon",
+   "pt": "Arma Espiritual",
+   "desc": "<p>Você cria uma arma espectral flutuante dentro do alcance, que dura enquanto a magia durar ou até você conjurá-la de novo. Ao conjurar, você pode fazer um ataque de magia corpo a corpo contra uma criatura a até 5 pés da arma. Se acertar, o alvo sofre dano de energia igual a 1d8 + o seu modificador de habilidade de conjuração.</p><p>Com uma ação bônus no seu turno, você pode mover a arma até 20 pés e repetir o ataque contra uma criatura a até 5 pés dela.</p><p>A arma pode ter a forma que você quiser. Clérigos de divindades associadas a uma arma específica fazem o efeito da magia se parecer com essa arma.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 3º nível ou superior, o dano aumenta em 1d8 para cada dois níveis do espaço acima do 2º.</p>",
+   "se": null
+  },
+  {
+   "en": "Spirit Guardians",
+   "pt": "Espíritos Guardiões",
+   "desc": "<p>Você chama espíritos para protegê-lo. Eles esvoaçam à sua volta, a até 15 pés, enquanto a magia durar. Se você for bom ou neutro, a forma espectral deles parece angelical ou feérica (você escolhe). Se for mau, parecem ínferos.</p><p>Ao conjurar a magia, você pode indicar qualquer número de criaturas que consiga ver para não serem afetadas. O deslocamento de uma criatura afetada cai pela metade na área, e quando ela entra na área pela primeira vez no turno, ou começa o turno ali, deve fazer um teste de resistência de Sabedoria. Se falhar, sofre 3d8 de dano radiante (se você for bom ou neutro) ou 3d8 de dano necrótico (se for mau). Se passar, sofre metade.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 4º nível ou superior, o dano aumenta em 1d8 para cada nível do espaço acima do 3º.</p>",
+   "se": null
+  },
+  {
+   "en": "Cure Wounds",
+   "pt": "Curar Ferimentos",
+   "desc": "<p>A criatura que você toca recupera pontos de vida iguais a 1d8 + o seu modificador de habilidade de conjuração. Esta magia não tem efeito em mortos-vivos nem em construtos.</p><p><strong>Em níveis superiores.</strong> Quando você conjura esta magia com um espaço de 2º nível ou superior, a cura aumenta em 1d8 para cada nível do espaço acima do 1º.</p>",
+   "se": null
+  },
+  {
+   "en": "Mace",
+   "pt": "Maça",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Chain Mail",
+   "pt": "Cota de malha",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Light Crossbow",
+   "pt": "Besta leve",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Quarterstaff",
+   "pt": "Bordão",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Scale Mail",
+   "pt": "Brunea",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Greatsword",
+   "pt": "Espada grande",
+   "desc": null,
+   "se": null
+  },
+  {
+   "en": "Javelin",
+   "pt": "Azagaia",
+   "desc": null,
+   "se": null
+  }
+ ],
+ "ativ": {
+  "Attack": "Ataque",
+  "Save": "Teste de resistência",
+  "Use": "Usar",
+  "Cast": "Conjurar",
+  "Damage": "Dano",
+  "Heal": "Cura",
+  "Change Appearance": "Mudar a aparência",
+  "Investigate Disguise Check": "Investigação (perceber o disfarce)",
+  "Investigate Illusion Check": "Investigação (perceber a ilusão)",
+  "Damage: 3d6 Radiant Damage": "Dano: 3d6 radiante",
+  "Damage: 1d6 Force Damage": "Dano: 1d6 de energia",
+  "Damage: 1d6 Radiant Damage": "Dano: 1d6 radiante"
+ },
+ "campos": {
+  "understands the languages spoken by its creator but can't speak": "entende os idiomas falados pelo criador, mas não fala",
+  "damage from spells": "dano de magias"
+ }
+}
