@@ -38,12 +38,8 @@ Hooks.once("init", () => {
   game.modules.get(MOD).api = {instalar, roda, criaMacros};
 });
 Hooks.once("ready", async () => {
-  if (!game.users.activeGM?.isSelf) return;
-  const ja = game.settings.get(MOD, "instalado"), ver = game.modules.get(MOD).version; if (ja === ver) return;
-  const ok = await foundry.applications.api.DialogV2.confirm({window: {title: "Taça de Âmbar"},
-    content: ja ? `<p>O módulo foi atualizado (${ja} → ${ver}). Atualizar a cena, os NPCs e os diários agora?</p><p>Seus ajustes manuais na cena são preservados.</p>`
-                : `<p>Instalar a <strong>Taça de Âmbar</strong> neste mundo?</p><p>Cria a cena com 4 níveis, os atores, os tokens, os diários e as playlists. Leva alguns minutos.</p>`});
-  if (ok) await instalar(); else { await criaMacros(); ui.notifications.info("Taça de Âmbar: quando quiser, rode a macro “Taça — Instalar ou atualizar TUDO”."); await game.settings.set(MOD, "instalado", ver); }
+  if (!game.users.activeGM?.isSelf || game.scenes.get("TacaDeAmbarCena1")) return;
+  ui.notifications.info("Taça de Âmbar: abra o compêndio “Taça de Âmbar” (aba Compêndios), clique na aventura e em Importar para criar a cena, os NPCs e os diários.", {permanent: true});
 });
 
 /* ---- Domo: a porta secreta com a flag acao = "domo". ABRIR quebra o domo (troca os tiles, liga a queda pelo rombo e derruba quem estava em cima); FECHAR conserta. */
