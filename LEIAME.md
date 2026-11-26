@@ -1,6 +1,6 @@
 # Taça de Âmbar — módulo para Foundry VTT v14 (dnd5e)
 
-Battlemap da Taça de Âmbar (Westruun, Tal'Dorei) com tudo configurado. Versão 1.1.0, imagens da geração `v1119_1846`.
+Battlemap da Taça de Âmbar (Westruun, Tal'Dorei) com tudo configurado. Versão 1.1.1, imagens da geração `v1119_1846`.
 
 ## Instalar
 1. Instale pelo endereço do manifesto: `https://github.com/arcanolab/arcano-taca-de-ambar/releases/latest/download/module.json` (a pasta tem de se chamar `arcano-taca-de-ambar`).
@@ -19,7 +19,7 @@ A aventura traz: 1 cena com 4 níveis (75 tokens já nos lugares, 36 notas), 79 
 - Foundry VTT 14 e sistema dnd5e 5.x. Recomendado: módulo `arcano-doors` (quebrar e consertar o Espelho pela porta).
 
 ## Como este módulo é feito
-Não edite os arquivos aqui: são gerados. Fonte em `Battlemaps/Taca_de_Ambar/foundry/`: `gerar_cena_taca.py` → aplicar no mundo local → `montar_modulo_taca.py` → `montar_aventura_taca.py`.
+Não edite os arquivos aqui: são gerados. Fonte em `Battlemaps/Taca_de_Ambar/foundry/`: `aventura_taca.json` (a aventura inteira) → `montar_aventura_taca.py` grava o compêndio. Para levar para o pacote um ajuste feito no mundo local: `montar_aventura_taca.py --do-mundo`.
 As macros `assets/MACRO_taca_*.js` de instalar por partes continuam no pacote só como reserva; o caminho normal é a aventura.
 
 ## Aviso
